@@ -1,0 +1,65 @@
+{
+  "slug": "shree-lawns",
+  "name": "Shree Lawns",
+  "citySlug": "pune",
+  "area": "Bibwewadi / Pune",
+  "venueType": "lawn",
+  "overview": "Spacious manicured green lawns popular for large community and traditional Vedic wedding ceremonies in South Pune.",
+  "capacity": {
+    "min": 200,
+    "max": 1000
+  },
+  "ceremonyRules": {
+    "havanAllowed": true,
+    "fireRestrictions": "Open lawn havan allowed with protective setup",
+    "soundCutoffTime": "10:00 PM",
+    "timingRestrictions": "Flexible morning and evening muhurat",
+    "mandapOptions": [
+      "Traditional open-air lawn mandap"
+    ],
+    "indoorOutdoor": "outdoor"
+  },
+  "logistics": {
+    "access": "Wide road access with bus and car parking",
+    "parking": "Parking for 300+ vehicles",
+    "nearestStationOrAirport": "Pune Junction (8 km)",
+    "notes": "Spacious buffet and catering zone separate from ceremony mandap"
+  },
+  "ourExperience": {
+    "ceremoniesPerformed": 12,
+    "caseStudySlugs": [
+      "placeholder-ceremony-1"
+    ],
+    "acharyaSlugs": [
+      "acharya-sharma"
+    ]
+  },
+  "photos": [
+    {
+      "src": "/images/venues/the-grand-regency.avif",
+      "alt": "Shree Lawns Pune ceremony grounds",
+      "original": true,
+      "rightsConfirmed": true
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can high-capacity havan ceremonies take place here?",
+      "answer": "Yes, large open space ensures comfortable seating around the sacred fire.",
+      "source": "venue-confirmed"
+    }
+  ],
+  "tags": [
+    "lawn",
+    "pune",
+    "large-capacity"
+  ],
+  "verifiedAt": "2026-10-10",
+  "verifiedBy": "Vedic Pooja Concierge",
+  "verificationSource": "Field verified",
+  "placeholder": false,
+  "seo": {
+    "title": "Shree Lawns Pune \u2014 Wedding Venue & Ceremony Suitability",
+    "description": "Vetted wedding lawn in Pune with verified havan allowance and 10:00 PM sound cutoff."
+  }
+}

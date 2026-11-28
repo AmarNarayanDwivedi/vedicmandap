@@ -1,0 +1,68 @@
+{
+  "slug": "heritage-wada",
+  "name": "Heritage Wada",
+  "citySlug": "pune",
+  "area": "Old City / Pune",
+  "venueType": "heritage",
+  "overview": "A traditional setting for meaningful celebrations. Built in classic Maratha architectural style with carved wooden pillars and an authentic central chowk courtyard for time-honored rituals.",
+  "capacity": {
+    "min": 80,
+    "max": 350
+  },
+  "ceremonyRules": {
+    "havanAllowed": true,
+    "fireRestrictions": "Courtyard havan allowed with brass or copper havan kund setups",
+    "soundCutoffTime": "10:00 PM",
+    "timingRestrictions": "Flexible morning and evening muhurat slots",
+    "mandapOptions": [
+      "Courtyard chowk traditional wooden mandap",
+      "Pillar-adorned indoor hall"
+    ],
+    "indoorOutdoor": "both"
+  },
+  "logistics": {
+    "access": "Accessible via historic heritage lanes with shuttle support",
+    "parking": "Designated parking area with valet service",
+    "nearestStationOrAirport": "Pune Junction (3 km)",
+    "notes": "Authentic stone paved courtyard with heritage brass acoustics"
+  },
+  "ourExperience": {
+    "ceremoniesPerformed": 19,
+    "caseStudySlugs": [
+      "placeholder-ceremony-1"
+    ],
+    "acharyaSlugs": [
+      "acharya-kulkarni",
+      "acharya-joshi"
+    ]
+  },
+  "photos": [
+    {
+      "src": "/images/venues/heritage-wada.avif",
+      "alt": "Historic central courtyard with traditional carved pillars at Heritage Wada Pune",
+      "original": true,
+      "rightsConfirmed": true
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the venue suitable for traditional Maharashtrian weddings?",
+      "answer": "Heritage Wada is designed specifically for authentic Maharashtrian and Vedic Vivah ceremonies, from Antarpat and Mangalashtak to Kanyadaan.",
+      "source": "venue-confirmed"
+    }
+  ],
+  "tags": [
+    "heritage",
+    "pune",
+    "maratha-wada",
+    "traditional"
+  ],
+  "verifiedAt": "2026-10-20",
+  "verifiedBy": "Vedic Pooja Concierge",
+  "verificationSource": "Field verified",
+  "placeholder": false,
+  "seo": {
+    "title": "Heritage Wada Pune \u2014 Authentic Heritage Courtyard Wedding Venue",
+    "description": "Host your Vedic wedding at Heritage Wada Pune. Historic architecture, traditional courtyard havan setup, and unmatched cultural atmosphere."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "kanyadaan",
+  "name": "Kanyadaan",
+  "directAnswer": "Kanyadaan is the sacred act of a father (or family elder) giving away the daughter in marriage. The word means 'gift of a virgin' — it is one of the most emotionally significant rituals of a Vedic wedding, witnessed by the sacred fire and the assembled family. TODO: replace with real copy.",
+  "meaning": "Kanyadaan represents the highest form of daana (gift) in Vedic tradition — the giving of one's daughter into the care of a worthy groom. It symbolises trust, love, and the continuation of dharma. TODO: replace with real copy.",
+  "whenPerformed": "Performed during the main wedding ceremony, typically just before the Vivah Homa, when the bride's hand is placed in the groom's hand by the father or elder. TODO: replace.",
+  "procedure": [
+    "The bride's father (or appointed elder) holds the bride's right hand.",
+    "Mantras are recited by the Acharya as the groom accepts responsibility.",
+    "Water (sankalpam) is poured, sealing the gift.",
+    "The groom recites vows of protection and dharma."
+  ],
+  "preparation": ["Coconut or betel nut for the ritual", "Water vessel (Kalash) for Sankalpam", "Turmeric, kumkum, akshat"],
+  "samagri": ["Kalash", "Akshat", "Kumkum", "Coconut", "Betel leaves"],
+  "regionalVariations": [
+    { "region": "Maharashtra", "description": "The Antarpat (a white cloth held between bride and groom) is lifted at the moment of Kanyadaan. TODO: verify with real research." },
+    { "region": "South India", "description": "The equivalent ritual is called Kanyaadaanam, with slight mantra variations by sub-tradition. TODO: verify and expand." }
+  ],
+  "relatedServiceSlugs": ["wedding-ceremony"],
+  "seo": {
+    "title": "Kanyadaan — Meaning, Procedure & Significance | Vedic Pooja",
+    "description": "Learn about Kanyadaan — its Vedic meaning, the procedure during a wedding ceremony, and regional variations. TODO: replace with real description."
+  },
+  "indexable": true,
+  "placeholder": true
+}

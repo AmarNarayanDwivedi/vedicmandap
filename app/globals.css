@@ -1,0 +1,715 @@
+@import "tailwindcss";
+
+/* ══════════════════════════════════════════════════
+   DESIGN TOKENS — Vedic Wedding Brand
+   Source: Premium_Indian_Wedding_Brand_Style_Guide.png
+   ══════════════════════════════════════════════════ */
+
+:root {
+  /* ── Typography Fallbacks & Base ────────── */
+  --font-heading: 'Gilda Display', 'Cinzel', 'Playfair Display', Georgia, serif;
+  --font-body: 'Figtree', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-devanagari: 'Tiro Devanagari Hindi', 'Noto Serif Devanagari', serif;
+
+  /* ── Core palette ─────────────────────────── */
+  --color-ivory:         #FAF6EE;
+  --color-warm-white:    #FFFDF8;
+  --color-sand:          #EFE7D8;
+  --color-charcoal:      #1F1D1A;
+  --color-ink-muted:     #4A4238;
+  --color-ink-soft:      rgba(31,29,26,0.75);
+  --color-gold:          #B08D4F;
+  --color-gold-dark:     #7A5C28;
+  --color-gold-darker:   #5E451B;
+  --color-gold-light:    #D4A96A;
+  --color-gold-hairline: rgba(176,141,79,0.45);
+  --color-vermilion:     #B4322B;
+  --color-vermilion-dk:  #8F2420;
+  --color-whatsapp:      #1FA463;
+  --color-dark-bg:       #1A1714;
+  --color-dark-border:   #3A2E22;
+
+  --background: #FFFFFF;
+  --foreground: var(--color-charcoal);
+
+  /* ── Radius ──────────────────────────────── */
+  --radius-card:  14px;
+  --radius-chip:  9999px;
+  --radius-input: 10px;
+  --radius-image: 12px;
+
+  /* ── Shadows ─────────────────────────────── */
+  --shadow-card:       0 8px 24px rgba(31,29,26,0.06);
+  --shadow-card-hover: 0 12px 36px rgba(176,141,79,0.12);
+  --shadow-modal:      0 24px 64px rgba(31,29,26,0.18);
+}
+
+/* ── Tailwind theme extension ─────────────── */
+@theme inline {
+  --color-background:    var(--background);
+  --color-foreground:    var(--foreground);
+  --color-ivory:         var(--color-ivory);
+  --color-warm-white:    var(--color-warm-white);
+  --color-sand:          var(--color-sand);
+  --color-charcoal:      var(--color-charcoal);
+  --color-ink-muted:     var(--color-ink-muted);
+  --color-gold:          var(--color-gold);
+  --color-gold-dark:     var(--color-gold-dark);
+  --color-gold-darker:   var(--color-gold-darker);
+  --color-gold-light:    var(--color-gold-light);
+  --color-vermilion:     var(--color-vermilion);
+  --color-vermilion-dk:  var(--color-vermilion-dk);
+  --color-dark-bg:       var(--color-dark-bg);
+  --color-dark-border:   var(--color-dark-border);
+  --color-whatsapp:      var(--color-whatsapp);
+  --font-heading:    var(--font-heading);
+  --font-body:       var(--font-body);
+  --font-devanagari: var(--font-devanagari);
+}
+
+/* ══════════════════════════════════════════════════
+   BASE
+   ══════════════════════════════════════════════════ */
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+h1,h2,h3,h4,h5,h6 { font-family: var(--font-heading), ui-serif, Georgia, serif; }
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ══════════════════════════════════════════════════
+   FESTIVE BACKDROP & CSS CUSTOM PROPERTIES
+   ══════════════════════════════════════════════════ */
+
+@property --bg-a {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #FFFFFF;
+}
+
+@property --bg-b {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #FFFDF8;
+}
+
+@property --bg-c {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #FAF7EE;
+}
+
+@property --glow {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #FFFFFF;
+}
+
+:root {
+  --bg-a: #FFFFFF;
+  --bg-b: #FFFDF8;
+  --bg-c: #FAF7EE;
+  --glow: #FFFFFF;
+}
+
+/* White-shade Mood Definitions mapped to [data-mood] */
+[data-mood="dawn"], :root {
+  --bg-a: #FFFFFF;
+  --bg-b: #FFFDF8;
+  --bg-c: #FAF7EE;
+  --glow: #FFFFFF;
+}
+
+[data-mood="rose"] {
+  --bg-a: #FFFFFF;
+  --bg-b: #FCF9F7;
+  --bg-c: #F8F4F0;
+  --glow: #FFFDFC;
+}
+
+[data-mood="peacock"] {
+  --bg-a: #FFFFFF;
+  --bg-b: #F9FAF9;
+  --bg-c: #F4F6F4;
+  --glow: #FFFFFF;
+}
+
+[data-mood="sandalwood"] {
+  --bg-a: #FFFFFF;
+  --bg-b: #FAF8F3;
+  --bg-c: #F5F2E9;
+  --glow: #FFFDF8;
+}
+
+[data-mood="mehendi"] {
+  --bg-a: #FFFFFF;
+  --bg-b: #FAF9F5;
+  --bg-c: #F5F4EC;
+  --glow: #FFFFFF;
+}
+
+[data-mood="dusk"] {
+  --bg-a: #FFFFFF;
+  --bg-b: #FAF8F9;
+  --bg-c: #F6F3F5;
+  --glow: #FFFFFF;
+}
+
+[data-mood="gold"] {
+  --bg-a: #FFFFFF;
+  --bg-b: #FAF8F2;
+  --bg-c: #F6F2E7;
+  --glow: #FFFDF5;
+}
+
+[data-mood="terracotta"] {
+  --bg-a: #FFFFFF;
+  --bg-b: #FAF8F6;
+  --bg-c: #F6F2EE;
+  --glow: #FFFFFF;
+}
+
+[data-mood="wine"] {
+  --bg-a: #FFFFFF;
+  --bg-b: #FAF8FA;
+  --bg-c: #F5F2F4;
+  --glow: #FFFFFF;
+}
+
+[data-mood="sand"] {
+  --bg-a: #FFFFFF;
+  --bg-b: #FAF8F4;
+  --bg-c: #F6F3EB;
+  --glow: #FFFDF8;
+}
+
+.festive-color-wash {
+  background: 
+    radial-gradient(ellipse 80% 60% at 75% 25%, var(--glow) 0%, transparent 60%),
+    linear-gradient(135deg, var(--bg-a) 0%, var(--bg-b) 50%, var(--bg-c) 100%);
+  transition: --bg-a 1.2s cubic-bezier(0.65, 0, 0.35, 1),
+              --bg-b 1.2s cubic-bezier(0.65, 0, 0.35, 1),
+              --bg-c 1.2s cubic-bezier(0.65, 0, 0.35, 1),
+              --glow 1.2s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* Diya glow animations */
+.diya-glow-1 {
+  background: radial-gradient(circle, var(--glow) 0%, transparent 70%);
+  opacity: 0.35;
+  animation: floatGlow1 48s ease-in-out infinite alternate;
+}
+
+.diya-glow-2 {
+  background: radial-gradient(circle, var(--glow) 0%, transparent 70%);
+  opacity: 0.25;
+  animation: floatGlow2 60s ease-in-out infinite alternate;
+}
+
+@keyframes floatGlow1 {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(60px, 80px) scale(1.15); }
+  100% { transform: translate(-40px, 40px) scale(0.95); }
+}
+
+@keyframes floatGlow2 {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-80px, -60px) scale(1.2); }
+  100% { transform: translate(50px, -30px) scale(0.9); }
+}
+
+@keyframes spinMandalaSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spinMandalaReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+.animate-spin-mandala-slow {
+  animation: spinMandalaSlow 160s linear infinite;
+}
+
+.animate-spin-mandala-reverse {
+  animation: spinMandalaReverse 220s linear infinite;
+}
+
+/* Marigold Petals Drift */
+.marigold-petal {
+  top: -40px;
+  animation-name: petalFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes petalFall {
+  0% {
+    transform: translateY(-20px) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(105vh) translateX(60px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Pause animations when tab is hidden */
+.backdrop-paused *,
+.backdrop-paused {
+  animation-play-state: paused !important;
+}
+
+/* Floating Sheet Surfaces */
+.sheet-surface {
+  background-color: rgba(250, 246, 238, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(226, 213, 190, 0.7);
+  box-shadow: 0 -10px 32px -6px rgba(26, 23, 20, 0.05), 0 10px 24px -4px rgba(26, 23, 20, 0.03);
+}
+
+@keyframes accordionDown {
+  from { height: 0; }
+  to { height: var(--radix-accordion-content-height); }
+}
+
+@keyframes accordionUp {
+  from { height: var(--radix-accordion-content-height); }
+  to { height: 0; }
+}
+
+.animate-accordion-down {
+  animation: accordionDown 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-accordion-up {
+  animation: accordionUp 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sheet-surface-sand {
+  background-color: rgba(244, 239, 230, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(226, 213, 190, 0.7);
+  box-shadow: 0 -10px 32px -6px rgba(26, 23, 20, 0.05), 0 10px 24px -4px rgba(26, 23, 20, 0.03);
+}
+
+.sheet-surface-pearl {
+  background-color: rgba(255, 253, 248, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(226, 213, 190, 0.7);
+  box-shadow: 0 -10px 32px -6px rgba(26, 23, 20, 0.05), 0 10px 24px -4px rgba(26, 23, 20, 0.03);
+}
+
+.sheet-surface-champagne {
+  background-color: rgba(248, 242, 228, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(226, 213, 190, 0.7);
+  box-shadow: 0 -10px 32px -6px rgba(26, 23, 20, 0.05), 0 10px 24px -4px rgba(26, 23, 20, 0.03);
+}
+
+/* ══════════════════════════════════════════════════
+   PATTERNS & LUXURY VEDIC BACKGROUND SHADES
+   ══════════════════════════════════════════════════ */
+
+/* Shade 1: Sacred Ivory — Pure, luminous handmade paper grain with gold radial warmth */
+.bg-shade-ivory {
+  background-color: #FAF6EE;
+  background-image: 
+    radial-gradient(ellipse at 50% 0%, rgba(212, 169, 106, 0.08) 0%, transparent 65%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+}
+
+/* Shade 2: Temple Sand — Chandan & warm sandstone with faint gold lotus lattice */
+.bg-shade-sand {
+  background-color: #F4EFE6;
+  background-image: 
+    radial-gradient(circle at 50% 100%, rgba(176, 141, 79, 0.06) 0%, transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='%23B08D4F' stroke-width='0.4' opacity='0.05'%3E%3Cellipse cx='40' cy='40' rx='12' ry='18'/%3E%3Cellipse cx='40' cy='40' rx='18' ry='12'/%3E%3Ccircle cx='40' cy='40' r='6'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: auto, 80px 80px;
+}
+
+/* Shade 3: Pearl Silk — Crisp, elevated warm white for high-contrast reading */
+.bg-shade-pearl {
+  background-color: #FFFDF8;
+  background-image: 
+    radial-gradient(circle at 50% 30%, rgba(255, 253, 248, 1) 0%, rgba(248, 242, 233, 0.5) 100%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
+}
+
+/* Shade 4: Champagne Dawn — Golden celebratory warmth with subtle zari micro-weave */
+.bg-shade-champagne {
+  background-color: #F8F2E4;
+  background-image: 
+    radial-gradient(ellipse at 80% 20%, rgba(212, 169, 106, 0.09) 0%, transparent 60%),
+    radial-gradient(ellipse at 20% 80%, rgba(180, 50, 43, 0.03) 0%, transparent 60%),
+    repeating-linear-gradient(45deg, rgba(176, 141, 79, 0.015) 0px, rgba(176, 141, 79, 0.015) 1px, transparent 1px, transparent 10px);
+}
+
+/* Shade 5: Royal Sanctum — Deep charcoal with fine gold quatrefoil/ogee lattice */
+.bg-shade-sanctum {
+  background-color: var(--color-dark-bg);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23B08D4F' stroke-opacity='0.28' stroke-width='0.8'%3E%3Cpath d='M24 0 C16 12 16 16 0 24 C16 32 16 36 24 48 C32 36 32 32 48 24 C32 16 32 12 24 0 Z'/%3E%3Ccircle cx='24' cy='24' r='3.5' stroke='%23B08D4F' stroke-opacity='0.35'/%3E%3Ccircle cx='0' cy='0' r='3.5' stroke='%23B08D4F' stroke-opacity='0.35'/%3E%3Ccircle cx='48' cy='0' r='3.5' stroke='%23B08D4F' stroke-opacity='0.35'/%3E%3Ccircle cx='0' cy='48' r='3.5' stroke='%23B08D4F' stroke-opacity='0.35'/%3E%3Ccircle cx='48' cy='48' r='3.5' stroke='%23B08D4F' stroke-opacity='0.35'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 48px 48px;
+}
+
+/* Center Vedic Ornamental Background with bg.avif (feathered, with gold paisley and lotus margins) */
+.bg-vedic-ornament {
+  background-color: #FAF6EE;
+  background-image: 
+    radial-gradient(ellipse at 50% 60%, rgba(250, 246, 238, 0.4) 0%, rgba(250, 246, 238, 0.9) 100%),
+    url('/images/hero/bg.avif');
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: min(100vw, 2160px) auto;
+}
+
+/* Paper texture grain — subtle organic luxury */
+.bg-paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+/* Jaali lattice — dark charcoal with fine gold quatrefoil/ogee lattice lines */
+.bg-jaali {
+  background-color: var(--color-dark-bg);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23B08D4F' stroke-opacity='0.28' stroke-width='0.8'%3E%3Cpath d='M24 0 C16 12 16 16 0 24 C16 32 16 36 24 48 C32 36 32 32 48 24 C32 16 32 12 24 0 Z'/%3E%3Ccircle cx='24' cy='24' r='3.5' stroke='%23B08D4F' stroke-opacity='0.35'/%3E%3Ccircle cx='0' cy='0' r='3.5' stroke='%23B08D4F' stroke-opacity='0.35'/%3E%3Ccircle cx='48' cy='0' r='3.5' stroke='%23B08D4F' stroke-opacity='0.35'/%3E%3Ccircle cx='0' cy='48' r='3.5' stroke='%23B08D4F' stroke-opacity='0.35'/%3E%3Ccircle cx='48' cy='48' r='3.5' stroke='%23B08D4F' stroke-opacity='0.35'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 48px 48px;
+}
+
+/* Lotus lattice — sand section backgrounds */
+.bg-lotus-lattice {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='%23B08D4F' stroke-width='0.5' opacity='0.1'%3E%3Cellipse cx='40' cy='40' rx='12' ry='18'/%3E%3Cellipse cx='40' cy='40' rx='18' ry='12'/%3E%3Ccircle cx='40' cy='40' r='6'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+/* ══════════════════════════════════════════════════
+   ARCH / TEMPLE-ARCH MASKS
+   ══════════════════════════════════════════════════ */
+
+.arch-mask {
+  clip-path: polygon(
+    0% 100%, 0% 25%, 5% 12%, 15% 4%, 30% 0.5%,
+    50% 0%, 70% 0.5%, 85% 4%, 95% 12%, 100% 25%, 100% 100%
+  );
+}
+
+.arch-mask-tall {
+  clip-path: polygon(
+    0% 100%, 0% 20%, 4% 9%, 13% 2.5%, 28% 0.3%,
+    50% 0%, 72% 0.3%, 87% 2.5%, 96% 9%, 100% 20%, 100% 100%
+  );
+}
+
+/* ══════════════════════════════════════════════════
+   BORDER LANGUAGE
+   ══════════════════════════════════════════════════ */
+
+.rule-solid   { border: 1.5px solid var(--color-gold); border-radius: var(--radius-card); }
+.rule-dashed  { border: 1.5px dashed var(--color-gold-hairline); border-radius: var(--radius-card); }
+.rule-hairline { border: 0.5px solid var(--color-gold-hairline); }
+
+/* Lotus border repeat strip */
+.border-lotus-repeat {
+  height: 12px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12'%3E%3Cpath d='M20 1C20 1 18 4 18 6.5C18 8.3 18.9 9.8 20 10.4C21.1 9.8 22 8.3 22 6.5C22 4 20 1 20 1Z' fill='%23B08D4F' fill-opacity='0.4'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
+/* Offset gold keyline frame around images */
+.image-keyline {
+  position: relative;
+}
+.image-keyline::after {
+  content: '';
+  position: absolute;
+  inset: 8px -8px -8px 8px;
+  border: 1px solid var(--color-gold-hairline);
+  border-radius: var(--radius-image);
+  pointer-events: none;
+}
+
+/* CornerFrame corners on cards / images */
+.corner-frame { position: relative; }
+.corner-frame::before,
+.corner-frame::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-color: var(--color-gold);
+  border-style: solid;
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: 1;
+}
+.corner-frame::before { top: 8px; left: 8px; border-width: 1.5px 0 0 1.5px; }
+.corner-frame::after  { bottom: 8px; right: 8px; border-width: 0 1.5px 1.5px 0; }
+
+/* ══════════════════════════════════════════════════
+   TYPOGRAPHY UTILITIES
+   ══════════════════════════════════════════════════ */
+
+.eyebrow {
+  font-family: var(--font-body), sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-gold-dark);
+}
+
+.display-h1 {
+  font-family: var(--font-heading), serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+.display-h2 {
+  font-family: var(--font-heading), serif;
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+.display-h3 {
+  font-family: var(--font-heading), serif;
+  font-size: clamp(1.25rem, 2vw, 1.875rem);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.devanagari {
+  font-family: var(--font-devanagari), serif;
+  font-size: 1.1em;
+}
+
+/* ══════════════════════════════════════════════════
+   COMPONENT BASE STYLES
+   ══════════════════════════════════════════════════ */
+
+/* Card */
+.card {
+  background: var(--color-warm-white);
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-sand);
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.card:hover {
+  box-shadow: var(--shadow-card-hover);
+  border-color: rgba(176,141,79,0.4);
+  transform: translateY(-2px);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: var(--radius-chip);
+  font-family: var(--font-body), sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.btn-primary {
+  background: var(--color-vermilion);
+  color: var(--color-ivory);
+  border: 1.5px solid var(--color-vermilion);
+}
+.btn-primary:hover { background: var(--color-vermilion-dk); border-color: var(--color-vermilion-dk); }
+.btn-secondary {
+  background: transparent;
+  color: var(--color-charcoal);
+  border: 1.5px solid var(--color-gold);
+}
+.btn-secondary:hover { background: rgba(176,141,79,0.08); color: var(--color-gold); }
+.btn-whatsapp {
+  background: transparent;
+  color: var(--color-whatsapp);
+  border: 1.5px solid var(--color-whatsapp);
+}
+.btn-whatsapp:hover { background: rgba(31,164,99,0.08); }
+
+/* Chips */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 14px;
+  border-radius: var(--radius-chip);
+  font-size: 12px;
+  font-weight: 500;
+  font-family: var(--font-body), sans-serif;
+  border: 1px solid var(--color-gold-hairline);
+  background: rgba(239,231,216,0.4);
+  color: var(--color-charcoal);
+  transition: all 0.15s ease;
+}
+.chip:hover, .chip[data-active="true"] {
+  background: var(--color-vermilion);
+  color: var(--color-ivory);
+  border-color: var(--color-vermilion);
+}
+
+/* Form */
+.form-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: rgba(31,29,26,0.75);
+  margin-bottom: 6px;
+}
+.form-input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: var(--radius-input);
+  border: 1px solid var(--color-sand);
+  background: var(--color-warm-white);
+  color: var(--color-charcoal);
+  font-size: 14px;
+  font-family: var(--font-body), sans-serif;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 3px rgba(176,141,79,0.12);
+}
+
+/* Accordion */
+.accordion-item { border-bottom: 1px solid var(--color-sand); }
+.accordion-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 16px 0;
+  font-family: var(--font-heading), serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--color-charcoal);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  gap: 12px;
+  transition: color 0.15s;
+}
+.accordion-trigger:hover { color: var(--color-gold); }
+.accordion-panel {
+  padding: 12px 16px 16px;
+  background: rgba(239,231,216,0.25);
+  border-radius: 0 0 8px 8px;
+  margin-bottom: 4px;
+  color: rgba(31,29,26,0.8);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Direct Answer */
+.direct-answer {
+  border-left: 3px solid var(--color-gold);
+  padding: 14px 20px;
+  background: rgba(176,141,79,0.06);
+  border-radius: 0 8px 8px 0;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--color-charcoal);
+}
+
+/* Venue Table */
+.venue-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.venue-table th {
+  background: var(--color-sand);
+  color: var(--color-charcoal);
+  font-weight: 500;
+  padding: 10px 14px;
+  text-align: left;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+.venue-table td { padding: 10px 14px; border-bottom: 1px solid var(--color-sand); color: rgba(31,29,26,0.8); }
+.venue-table tr:last-child td { border-bottom: none; }
+
+/* ══════════════════════════════════════════════════
+   PROSE EDITORIAL
+   ══════════════════════════════════════════════════ */
+.prose-editorial {
+  max-width: 65ch;
+  line-height: 1.75;
+}
+.prose-editorial h2 {
+  font-family: var(--font-heading), serif;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  line-height: 1.25;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-charcoal);
+}
+.prose-editorial h3 {
+  font-family: var(--font-heading), serif;
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  line-height: 1.35;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  color: var(--color-charcoal);
+}
+.prose-editorial p { margin-bottom: 1.25rem; color: rgba(31,29,26,0.82); text-wrap: pretty; }
+.prose-editorial ul, .prose-editorial ol { margin-bottom: 1.25rem; padding-left: 1.5rem; }
+.prose-editorial li { margin-bottom: 0.5rem; }
+.prose-editorial a { color: var(--color-gold); text-decoration: underline; text-underline-offset: 3px; }
+.prose-editorial a:hover { color: var(--color-charcoal); }
+
+/* ══════════════════════════════════════════════════
+   MOTION (respects prefers-reduced-motion)
+   ══════════════════════════════════════════════════ */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  .hover-underline-gold { position: relative; }
+  .hover-underline-gold::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--color-gold);
+    transition: width 0.25s ease;
+  }
+  .hover-underline-gold:hover::after { width: 100%; }
+}

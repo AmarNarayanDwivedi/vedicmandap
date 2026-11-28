@@ -1,0 +1,24 @@
+{
+  "slug": "placeholder-ceremony-1",
+  "title": "A Beautiful Destination Wedding in Pune",
+  "ceremonyType": "Wedding",
+  "tradition": "Maharashtrian",
+  "city": "Pune",
+  "guestProfile": "200 guests",
+  "requirements": "Traditional setup",
+  "challenge": "Outdoor setup with rain threat",
+  "solution": "Moved mandap to covered area smoothly",
+  "acharyaSlugs": [
+    "acharya-deshpande"
+  ],
+  "gallery": [
+    {
+      "src": "/images/placeholder-ceremony.webp",
+      "alt": "Ceremony"
+    }
+  ],
+  "outcome": "A beautiful ceremony completed on time.",
+  "date": "2023-12-15",
+  "indexable": true,
+  "placeholder": true
+}

@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local design mockups, QA screenshots, and generated reports (not needed for deploy)
+/Sample/
+/qa/
+/reports/
+/playwright-report/
+/test-results/

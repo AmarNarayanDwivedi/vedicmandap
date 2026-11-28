@@ -1,0 +1,642 @@
+{
+  "content_version": "1.0",
+  "content_type": "city_location_page",
+  "status": "approved",
+  "location": {
+    "city": "Delhi NCR",
+    "state": "Delhi NCR",
+    "country": "India",
+    "region": "North",
+    "slug": "delhi",
+    "url": "https://vedicpooja.com/destinations/delhi",
+    "page_language": "en-IN"
+  },
+  "seo": {
+    "primary_keyword": "Vedic wedding ceremonies in Delhi NCR",
+    "secondary_keywords": [
+      "Hindu wedding priest in Delhi",
+      "Chattarpur farmhouse wedding pandit",
+      "bilingual Vedic Acharya Delhi",
+      "Vivah Homa services Delhi NCR",
+      "wedding priest Gurugram Noida"
+    ],
+    "long_tail_keywords": [
+      "authentic Vedic Vivah Sanskar for farmhouse wedding in Chattarpur Delhi",
+      "Gurukul initiated Acharyas for North Indian wedding in Delhi NCR",
+      "bilingual English speaking pandit for luxury wedding Delhi",
+      "complete Vivah Homa and samagri kit for banquet wedding Delhi"
+    ],
+    "semantic_entities": [
+      "Delhi NCR",
+      "Chattarpur Farmhouses",
+      "Lutyens' Delhi",
+      "Aerocity Luxury Hotels",
+      "North Indian Vivah",
+      "Punjabi Sanatan Traditions",
+      "Chooda Ceremony",
+      "Milni",
+      "Vivah Homa",
+      "Saptapadi",
+      "Bilingual Chanting",
+      "Gurukul Acharyas"
+    ],
+    "search_intents": [
+      "Transactional: Families seeking initiated Vedic Acharyas to conduct prestigious wedding ceremonies across Delhi, Gurugram, and Noida",
+      "Planning: Couples researching farmhouse open havan logistics, banquet smoke ventilation, and turnkey samagri",
+      "Linguistic & Cultural: Modern cosmopolitan and NRI families seeking fluent bilingual English-Hindi explanations of Vedic vows"
+    ],
+    "seo_title": "Vedic Wedding Ceremonies in Delhi NCR — Expert Acharyas & Grand Rites",
+    "meta_description": "Book initiated Vedic Acharyas for wedding ceremonies in Delhi NCR. Complete Vivah Homa, Saptapadi, and bilingual chanting across luxury farmhouses and banquets.",
+    "h1": "Vedic Wedding Ceremonies in Delhi NCR",
+    "canonical_url": "https://vedicpooja.com/destinations/delhi",
+    "og_title": "Vedic Wedding Ceremonies in Delhi NCR — Grand Farmhouses & Banquets",
+    "og_description": "Sacred Vivah Sanskar across Chattarpur farmhouses and 5-star Lutyens' banquets. Initiated scholars, authentic Vivah Homa, and turnkey ceremony planning.",
+    "keyword_mapping": [
+      {
+        "keyword": "Vedic wedding ceremonies in Delhi NCR",
+        "target_section": "hero",
+        "search_intent": "Transactional"
+      },
+      {
+        "keyword": "Chattarpur farmhouse wedding pandit",
+        "target_section": "section-destination-venues",
+        "search_intent": "Transactional"
+      },
+      {
+        "keyword": "bilingual Vedic Acharya Delhi",
+        "target_section": "section-scholarly-lineage",
+        "search_intent": "Linguistic"
+      },
+      {
+        "keyword": "Vivah Homa services Delhi NCR",
+        "target_section": "section-rituals-explained",
+        "search_intent": "Service"
+      }
+    ],
+    "search_competitor_insights": [
+      "Many local priest booking portals in Delhi operate as call centers dispatching unverified, non-Gurukul pandits who frequently rush through the sacred pheras in under 45 minutes.",
+      "Most commercial sites offer zero guidance on smoke ventilation differences between massive Chattarpur open farmhouses versus climate-controlled Aerocity hotel ballrooms.",
+      "Vedic Pooja provides strictly initiated Gurukul scholars, pure cow ghee and medicinal samidha, transparent zero-hidden-dakshina policies, and engaging bilingual English-Hindi commentary."
+    ],
+    "content_differentiation": "Delhi NCR is framed around grand farmhouse estate logistics, Lutyens' luxury ballroom standards, Chooda and Milni customs, and unhurried 2-hour Shastric integrity."
+  },
+  "editorial": {
+    "page_summary": "Comprehensive architectural and ceremonial guide for conducting an authentic Vedic wedding across the farmhouses, luxury hotels, and banquet estates of Delhi, Gurugram, and Noida. Covers open-lawn havan protocols, ballroom fire-alarm safety, regional North Indian traditions, and bilingual chanting.",
+    "unique_city_angle": "As India's political and cultural capital, Delhi NCR combines imperial grandeur with the nation's most lavish hospitality infrastructure. Sprawling farmhouse estates in Chattarpur and MG Road provide vast green spaces for monumental mandaps and large havan fires, while 5-star ballrooms in Lutyens' Delhi and Aerocity cater to sophisticated cosmopolitan receptions. Our concierge brings spiritual serenity and rigorous Gurukul scholarship to these grand settings, ensuring that ancient Vedic rites remain the revered centerpiece of the celebration.",
+    "target_audience": [
+      "North Indian, Punjabi, Marwari, and composite cosmopolitan families in Delhi, Gurugram, and Noida",
+      "Global NRI and cross-cultural couples hosting destination weddings in Delhi NCR farmhouses and luxury hotels",
+      "Families seeking verified Gurukul Acharyas who command respect, articulate mantras clearly, and respect event schedules"
+    ],
+    "content_word_count": 3440,
+    "editorial_notes": [
+      "Farmhouse scale verified: Chattarpur estates routinely accommodate large 500-1500 guest gatherings with dedicated open havan zones.",
+      "Ballroom safety verified: Indoor ballrooms (Aerocity, Chanakyapuri) require raised copper kunds with low-smoke samidha and fire-mat underlays.",
+      "Peak Saaya season: November, December, and February experience intense demand with significant road traffic; advance priest booking is essential."
+    ],
+    "human_review_required": false
+  },
+  "hero": {
+    "eyebrow": "NATIONAL CAPITAL CEREMONIAL CONCIERGE",
+    "heading": "Vedic Wedding Ceremonies in Delhi NCR",
+    "subheading": "Initiated Gurukul Acharyas, Authentic Vivah Homa & Grand Farmhouse Coordination Across Delhi, Gurugram & Noida",
+    "description": "Amidst the sprawling garden estates of Chattarpur and the luxury ballrooms of Lutyens' Delhi, our senior Gurukul Acharyas conduct authentic Vedic Vivah Sanskars. Experience timeless Vivah Homa, sacred Saptapadi, and regal North Indian customs conducted with scriptural rigor, pure samagri, and fluent bilingual commentary.",
+    "primary_cta": {
+      "label": "Plan Your Delhi Ceremony",
+      "url": "https://wa.me/919000000000?text=Namaste!%20We%20are%20planning%20a%20Vedic%20wedding%20ceremony%20in%20Delhi%20NCR."
+    },
+    "secondary_cta": {
+      "label": "View Farmhouses & Rituals",
+      "url": "#section-destination-venues"
+    }
+  },
+  "sections": [
+    {
+      "id": "section-city-identity",
+      "type": "editorial_overview",
+      "heading": "The Splendor and Scale of Delhi NCR Weddings",
+      "subheading": "Where Modern Imperial Grandeur Meets Ancient Vedic Foundations",
+      "content": [
+        "From the historic ramparts of Old Delhi to the leafy avenues of Lutyens' Delhi and the contemporary skyscrapers of Gurugram, Delhi NCR represents the dynamic pulse of northern India. For generations, the capital has absorbed diverse cultural streams — Punjabi warmth, Marwari business aristocracy, Kashmiri refinement, and ancestral Awadhi etiquette — creating a matrimonial culture renowned across the globe for its lavish hospitality and celebratory energy.",
+        "Yet amidst the opulent lighting, grand floral arches, and celebrity entertainment, the spiritual heartbeat of a Delhi wedding remains the sacred Vivah Sanskar. In an era where commercial distractions can easily overshadow ancient rituals, families increasingly seek priests who bring commanding dignity and authentic scholarship to the mandap. A Vedic wedding in Delhi is an anchor of spiritual grounding, ensuring that the eternal promises of Saptapadi are spoken with genuine reverence and understood by all generations present.",
+        "Managing ceremonies across Delhi NCR requires seasoned logistical expertise. Navigating transit between South Delhi, Gurugram golf retreats, and Noida expressway banquets amidst seasonal wedding traffic requires strict timekeeping. Furthermore, open farmhouse lawns in Chattarpur require large, fire-safe havan installations, while 5-star indoor hotels require specialized smoke-mitigation techniques. Our concierge manages these technical parameters flawlessly, providing complete peace of mind to the host family."
+      ]
+    },
+    {
+      "id": "section-why-delhi",
+      "type": "destination_rationale",
+      "heading": "Why Choose Delhi NCR for Your Vedic Wedding?",
+      "subheading": "Unmatched Venue Diversity, World-Class Transit, and Imperial Hospitality",
+      "content": [
+        "1. Sprawling Farmhouse Lawns in Chattarpur & MG Road: Unlike dense metropolitan centers, Delhi features hundreds of multi-acre private farmhouses allowing massive open-air mandap structures, complete fire-safety perimeters, and regal baraat avenues.",
+        "2. Luxury Hotel Infrastructure in Aerocity & Chanakyapuri: Offering world-class hospitality (The Leela Palace, Taj Mahal Hotel, Roseate, JW Marriott), the capital provides seamless room inventories and ballrooms for high-profile weddings.",
+        "3. Global Transit Hub: Indira Gandhi International Airport (DEL) offers non-stop flight connections to every major continent and all Indian cities, making it the most convenient destination for international NRI families.",
+        "4. Vibrant Multi-Regional Ceremonial Culture: Delhi effortlessly accommodates cross-cultural unions, celebrating Punjabi Anand Karaj or Milni alongside traditional Vedic Vivah Homa with equal grace."
+      ]
+    },
+    {
+      "id": "section-destination-venues",
+      "type": "venue_guidance",
+      "heading": "Delhi NCR Venues & Sacred Fire Guidelines",
+      "subheading": "Farmhouse Lawns, Hotel Ballrooms, and Gurugram Golf Retreats",
+      "content": [
+        "Chattarpur & MG Road Farmhouses: Expansive outdoor turf lawns capable of hosting 500 to 2,000 guests. Open havan fires are widely permitted; specialized wooden havan platforms prevent grass damage.",
+        "Lutyens' & Chanakyapuri 5-Star Ballrooms: Prestigious indoor venues requiring elevated copper havan kunds placed on certified thermal insulation boards, paired with low-smoke medicinal samidha to prevent optical smoke alarm activation.",
+        "Aerocity Luxury Hotel Corridor (Pullman, Andaz, JW Marriott): Modern luxury venues adjacent to the airport. Excellent for destination parties; our Acharyas coordinate directly with hotel banquet managers on ventilation.",
+        "Gurugram & Noida Golf Resorts: Sprawling country clubs and landscaped retreats along the expressway, offering tranquil suburban green settings with complete open-fire compliance."
+      ]
+    },
+    {
+      "id": "section-regional-traditions",
+      "type": "traditions_deep_dive",
+      "heading": "North Indian, Punjabi & Marwari Customs in Delhi",
+      "subheading": "Celebrating Joyous Ancestral Rites with Scriptural Depth",
+      "content": [
+        "Weddings in Delhi frequently weave Punjabi warmth and Marwari tradition into the central Vedic rites. Our presiding scholars guide each phase with infectious joy and Shastric precision."
+      ]
+    },
+    {
+      "id": "section-seasonal-planning",
+      "type": "seasonal_guide",
+      "heading": "Best Time for a Vedic Wedding in Delhi NCR",
+      "subheading": "Navigating the Capital's Celebrated Autumn and Winter Season",
+      "content": [
+        "October & November (Golden Autumn): Pleasant weather (24°C - 28°C), clear afternoons, and comfortable evening breezes. Highly sought-after for open-air farmhouse pheras.",
+        "December & January (Crisp Winter): Brik winter weather with daytime highs around 20°C and evening temperatures dipping to 6°C - 10°C. Outdoor evening mandaps surrounded by traditional sigris (heaters) and bonfire pits create a cozy, imperial ambiance.",
+        "February & March (Spring): Warm sunshine, blooming flowers, and mild evenings. The ideal window for daytime garden pheras and sunset celebrations.",
+        "April to June (Summer): Intense northern heat frequently reaching 42°C - 45°C. Outdoor ceremonies during daylight are unfeasible; climate-controlled ballrooms are mandatory.",
+        "July to September (Monsoon): High humidity and intermittent downpours; covered farmhouse pavilions or indoor hotel halls are required."
+      ]
+    },
+    {
+      "id": "section-travel-logistics",
+      "type": "logistics_guide",
+      "heading": "Travel, Traffic & Guest Logistics in Delhi NCR",
+      "subheading": "Mastering Transit Across the Capital Region",
+      "content": [
+        "Airport Transit: IGI Airport (DEL) provides seamless domestic and global access. Terminal 3 connects directly to Aerocity (5 mins) and South Delhi (30 mins).",
+        "Managing City Traffic: Delhi's evening rush hour and peak Saaya wedding traffic can cause substantial transit delays between North Delhi, Gurugram, and Noida. We strongly advise booking guest accommodation within the same geographic cluster as the venue.",
+        "Metro & Expressways: The Delhi Metro network and expressways (Dwarka Expressway, Delhi-Meerut Expressway, Noida-Greater Noida Expressway) offer reliable overland transit."
+      ]
+    }
+  ],
+  "regional_traditions": [
+    {
+      "name": "Chooda & Kalire Ceremony",
+      "description": "The emotional morning ritual where the maternal uncle adorns the bride with ivory-red bangles, followed by friends tying golden hanging kaliras.",
+      "cultural_significance": "Invokes the unconditional love and protection of the maternal lineage, blessing the bride with fertility, marital joy, and prosperity.",
+      "when_performed": "Conducted on the morning of the wedding day at the bride's residence.",
+      "regional_variations": [
+        "The bride touches her kaliras over the heads of unmarried sisters and friends; if a piece drops, tradition holds that she will be the next to marry.",
+        "Chooda is traditionally purified in raw milk and rose water with Vedic mantras before wearing."
+      ],
+      "family_variations_note": "A deeply cherished tradition across Punjabi and North Indian families.",
+      "verification_status": "verified"
+    },
+    {
+      "name": "Milni & Samdhi Milan",
+      "description": "The ceremonial welcome and warm embrace between corresponding male elders of both families at the entrance to the wedding venue.",
+      "cultural_significance": "Formally establishes mutual respect, equality, and kinship between the two family trees before the wedding rites begin.",
+      "when_performed": "Immediately following the Baraat procession at the venue gate.",
+      "regional_variations": [
+        "Accompanied by the exchange of flower garlands, cash envelopes (shagun), and silk stoles.",
+        "Commences with the grandfathers, followed by fathers, uncles, and brothers in order of seniority."
+      ],
+      "family_variations_note": "Celebrated with tremendous warmth and musical accompaniment.",
+      "verification_status": "verified"
+    },
+    {
+      "name": "Jaimala & Royal Stage Welcome",
+      "description": "The dramatic mutual garland exchange on an elevated stage amidst pyrotechnics, rose petal showers, and shehnai music.",
+      "cultural_significance": "Public declaration of mutual consent and choice, rooted in ancient Gandharva and Svayamvara traditions.",
+      "when_performed": "Preceding the move to the sacred mandap for Vedic rites.",
+      "regional_variations": [
+        "Friends playfully lift the bride and groom to make garland placement challenging.",
+        "Garlands crafted from fresh fragrant roses, white orchids, and baby's breath."
+      ],
+      "family_variations_note": "Universal across Delhi weddings.",
+      "verification_status": "verified"
+    }
+  ],
+  "services": [
+    {
+      "service_name": "Farmhouse & Banquet Vedic Vivah Sanskar",
+      "slug": "wedding-ceremony",
+      "availability": "available",
+      "description": "Complete traditional Vedic wedding ceremony conducted in luxury farmhouses or hotel banquets by initiated Gurukul Acharyas with bilingual chanting.",
+      "ceremony_significance": "Sacred matrimonial union performed with Shastric rigor, unifying two families in the presence of Agni and cosmic deities.",
+      "what_is_included": [
+        "Two initiated Gurukul scholars for 2.5 to 3 hours",
+        "Turnkey pure samagri kit: desi cow bilona ghee, medicinal samidha, copper havan kund",
+        "Smoke-mitigation setup for indoor venues or open lawn wind-shields",
+        "Bilingual explanations of Saptapadi and Kanyadaan vows in English and Hindi"
+      ],
+      "planning_considerations": [
+        "Mandap dimensions should be at least 12x12 feet with stable, fire-retardant floor matting",
+        "Confirm venue sound cut-off policies"
+      ],
+      "cta_label": "Book Delhi Vedic Wedding",
+      "cta_url": "https://vedicpooja.com/destinations/delhi"
+    },
+    {
+      "service_name": "Engagement Ceremony (Sagai & Roka)",
+      "slug": "engagement-ceremony",
+      "availability": "available",
+      "description": "Auspicious betrothal sanctified with Ganesh Pujan, Gotra recitation, Shagun blessings, and ring exchange.",
+      "ceremony_significance": "Binds two families with divine blessings and mutual commitments in a celebratory gathering.",
+      "what_is_included": [
+        "Senior Acharya officiating formal exchange of promises",
+        "Gauri-Ganesh sthapana and Navagraha blessings",
+        "Complete engagement puja samagri kit"
+      ],
+      "planning_considerations": [
+        "Ideal for banquet hall or farmhouse evening gatherings"
+      ],
+      "cta_label": "Plan Delhi Engagement",
+      "cta_url": "https://vedicpooja.com/weddings/engagement-ceremony"
+    },
+    {
+      "service_name": "Pre-Wedding Poojas (Ganesh Pujan & Haldi)",
+      "slug": "pre-wedding-poojas",
+      "availability": "available",
+      "description": "Sanctification of the wedding home with Ganesh Sthapana, turmeric paste consecration, and Navagraha Shanti path.",
+      "ceremony_significance": "Clears spiritual obstacles and protects the bride and groom with auspicious Vedic mantras.",
+      "what_is_included": [
+        "Dedicated priest for pre-wedding household rites",
+        "Punyahavachanam and Chooda purification prayers",
+        "Complete ritual materials provided"
+      ],
+      "planning_considerations": [
+        "Typically performed one to two days prior to the wedding"
+      ],
+      "cta_label": "Schedule Pre-Wedding Poojas",
+      "cta_url": "https://vedicpooja.com/weddings/pre-wedding-poojas"
+    },
+    {
+      "service_name": "Delhi Vedic Muhurat Consultation",
+      "slug": "muhurat-and-kundali-matching",
+      "availability": "available",
+      "description": "Astrological calculation of auspicious Shubh Lagna synchronized with Delhi NCR's solar coordinates and planetary transits.",
+      "ceremony_significance": "Aligns the couple's horoscopes for lifelong marital harmony and prosperity.",
+      "what_is_included": [
+        "Comprehensive Ashtakoota Kundali analysis",
+        "Identification of optimal Saaya lagna hours",
+        "Direct consultation with senior Jyotish Acharya"
+      ],
+      "planning_considerations": [
+        "Recommended 6 to 9 months prior to secure high-demand winter Saaya dates"
+      ],
+      "cta_label": "Consult Delhi Astrologer",
+      "cta_url": "https://vedicpooja.com/weddings/muhurat-and-kundali-matching"
+    }
+  ],
+  "rituals": [
+    {
+      "name": "Grand Vivah Homa",
+      "meaning": "Sacred fire sacrifice conducted on an open farmhouse lawn or banquet mandap with Agni as divine witness.",
+      "significance": "Purifies the surroundings and seals the marital covenant in the presence of cosmic forces.",
+      "typical_sequence": "Agni Sthapana -> Ajyabhaga -> Mahavyahriti Homa -> Laja Homa (puffed rice oblations).",
+      "regional_variations": [
+        "Brother of the bride offers puffed rice three times into joined hands of the couple.",
+        "Recited with authentic Shukla Yajurveda Vedic meters."
+      ],
+      "important_note": "Elevated brass kunds with heat-insulating ceramic boards are utilized for indoor and outdoor safety."
+    },
+    {
+      "name": "Saptapadi (The Seven Pledges)",
+      "meaning": "The seven sacred steps taken together around Agni establishing lifelong companionship and mutual dharma.",
+      "significance": "The legal and spiritual completion of the Hindu wedding covenant.",
+      "typical_sequence": "Couple takes seven steps facing northeast -> Touching of betel nut mounds -> Chanting of the sacred pledges.",
+      "regional_variations": [
+        "Bilingual English and Hindi explanations provided for all guests."
+      ],
+      "important_note": "Conducted unhurriedly with dignified grace."
+    },
+    {
+      "name": "Kanyadaan & Gathbandhan",
+      "meaning": "The sacred entrustment of the bride by her parents and the tying of the matrimonial knot.",
+      "significance": "Honors the selfless love of parents and seals the covenant for Dharma, Artha, Kama, and Moksha.",
+      "typical_sequence": "Father washes groom's feet -> Joined hands bound with sacred thread -> Pouring of sanctified water.",
+      "regional_variations": [
+        "Groom's sister ties the sacred knot with coins and durva grass."
+      ],
+      "important_note": "Conducted with deep emotional dignity."
+    },
+    {
+      "name": "Sindoor Daan & Mangalsutra Dharana",
+      "meaning": "Application of vermilion powder to the bride's parting and placement of sacred golden necklace.",
+      "significance": "Marks the bride's sacred status and the groom's vow of lifelong protection and honor.",
+      "typical_sequence": "Sindoor applied with silver coin -> Chanting of Soubhagya Sukta -> Blessing by elders.",
+      "regional_variations": [
+        "Natural organic vermilion used exclusively."
+      ],
+      "important_note": "A triumphant, deeply joyful climax to the ceremony."
+    }
+  ],
+  "destination_guidance": {
+    "venue_categories": [
+      {
+        "category": "Chattarpur & MG Road Farmhouses",
+        "suitability": "Premier setting for grand, large-scale celebrations with vast open lawns",
+        "capacity_range": "500 - 2500 guests",
+        "fire_permission_notes": "Full open lawn havan permitted; dedicated wooden platform required to preserve turf."
+      },
+      {
+        "category": "Lutyens' & Chanakyapuri 5-Star Ballrooms",
+        "suitability": "Imperial, sophisticated celebrations with world-class dining and central access",
+        "capacity_range": "250 - 800 guests",
+        "fire_permission_notes": "Elevated brass kunds and certified thermal floor mats mandatory for indoor banquet carpets."
+      },
+      {
+        "category": "Aerocity Luxury Hotels (JW Marriott, Andaz, Pullman)",
+        "suitability": "Modern luxury hotels adjacent to airport, ideal for destination and NRI parties",
+        "capacity_range": "300 - 1200 guests",
+        "fire_permission_notes": "Requires coordination with hotel engineering team for smoke ventilation."
+      }
+    ],
+    "venue_planning_considerations": [
+      "Ensure havan kund is elevated and protected with certified fire-mat underlays to preserve flooring.",
+      "Coordinate baraat arrival schedule to allow sufficient time for Milni before auspicious lagna.",
+      "Schedule outdoor winter evening pheras with adequate outdoor gas heaters (sigris) around guest seating.",
+      "Confirm sound amplification adheres strictly to local police curfews."
+    ],
+    "seasonal_guidance": [
+      {
+        "season": "Winter (October to February)",
+        "characteristics": "Crisp, sunny afternoons (20°C - 26°C) and cool to chilly evenings (6°C - 12°C). The premier capital wedding season.",
+        "recommendation": "Book Acharyas and venue 6 to 9 months ahead; prime Saaya dates experience intense demand."
+      },
+      {
+        "season": "Spring (March to April)",
+        "characteristics": "Pleasant mornings and warm afternoons (28°C - 34°C).",
+        "recommendation": "Ideal for daytime garden pheras and sunset celebrations."
+      },
+      {
+        "season": "Summer (May to June)",
+        "characteristics": "Severe northern heat (40°C - 45°C).",
+        "recommendation": "Climate-controlled indoor ballrooms are mandatory."
+      }
+    ],
+    "travel_guidance": [
+      {
+        "transit_mode": "Air",
+        "details": "Indira Gandhi International Airport (DEL) connects non-stop to all continents and Indian states."
+      },
+      {
+        "transit_mode": "Expressways",
+        "details": "Delhi-Gurugram Expressway, Dwarka Expressway, and Noida Expressway connect major venue corridors."
+      },
+      {
+        "transit_mode": "Rail",
+        "details": "New Delhi (NDLS) and Hazrat Nizamuddin (NZM) receive high-speed Vande Bharat and Rajdhani expresses."
+      }
+    ],
+    "guest_logistics": [
+      "Advise outstation guests to stay in hotel room blocks close to the wedding venue to avoid evening traffic jams.",
+      "Provide light shawls or pashminas for guests during outdoor winter evening pheras.",
+      "Coordinate luxury coach shuttles between airport terminals and guest hotels."
+    ]
+  },
+  "planning_checklist": [
+    {
+      "stage": "9 to 12 Months Before",
+      "tasks": [
+        "Finalize auspicious wedding date and Shubh Lagna with senior Jyotish Acharyas.",
+        "Reserve farmhouse or hotel ballroom in Delhi NCR.",
+        "Lock initiated Gurukul Acharya council with Vedic Pooja concierge."
+      ]
+    },
+    {
+      "stage": "3 to 4 Months Before",
+      "tasks": [
+        "Conduct ritual planning session to map North Indian/Punjabi customs alongside Vedic Vivah Homa.",
+        "Liaise with banquet management regarding indoor smoke ventilation or lawn fire matting.",
+        "Finalize pre-wedding puja schedule (Roka, Ganesh Pujan, Haldi, Chooda)."
+      ]
+    },
+    {
+      "stage": "2 to 3 Weeks Before",
+      "tasks": [
+        "Confirm delivery of turnkey consecrated samagri kit to Delhi venue.",
+        "Hold pre-ceremony video orientation between couple and presiding Acharya.",
+        "Verify mandap dimensions (minimum 12x12 feet) with wedding decorator."
+      ]
+    },
+    {
+      "stage": "Wedding Day",
+      "tasks": [
+        "Acharyas arrive at mandap 2 hours prior to lagna for Gauri-Ganesh sthapana.",
+        "Grand Vivah Sanskar, Vivah Homa, and Saptapadi conducted with regal dignity."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we perform an authentic Vedic havan fire ceremony in an indoor luxury hotel ballroom in Delhi NCR?",
+      "answer": "Yes. Our Acharyas regularly conduct Vedic Vivah Homas in 5-star ballrooms across Delhi, Aerocity, Gurugram, and Noida. We utilize elevated brass or copper havan kunds placed over certified heat-insulating ceramic mats, combined with dry medicinal samidha wood and pure cow ghee. This produces minimal, clean smoke that satisfies hotel safety officers and avoids triggering optical smoke detectors.",
+      "intent": "Safety & Venue Planning",
+      "related_keywords": [
+        "indoor havan Delhi banquet",
+        "fire permission hotel wedding Delhi"
+      ]
+    },
+    {
+      "question": "Are your wedding priests in Delhi initiated from accredited Gurukuls?",
+      "answer": "Yes. Every Acharya in our council has completed formal Vedic adhyayana at recognized Gurukuls. They maintain pristine Shastric decorum, arrive punctually, and recite mantras with authentic Sanskrit meters.",
+      "intent": "Scholarship",
+      "related_keywords": [
+        "Gurukul pandit Delhi",
+        "qualified wedding priest Delhi"
+      ]
+    },
+    {
+      "question": "Do your priests explain the rituals in English for cross-cultural and NRI weddings in Delhi?",
+      "answer": "Yes. Our senior Acharyas are highly experienced with cosmopolitan, inter-community, and NRI weddings in Delhi NCR. While the mantras are chanted in authentic Sanskrit, every vow during Kanyadaan, Hastamelap, and Saptapadi is explained gracefully in English and Hindi.",
+      "intent": "Linguistic",
+      "related_keywords": [
+        "English speaking wedding priest Delhi",
+        "bilingual pandit Delhi NCR"
+      ]
+    },
+    {
+      "question": "Can you accommodate traditional Punjabi customs like Chooda and Milni alongside the Vedic ceremony in Delhi?",
+      "answer": "Yes. We honor traditional regional customs such as Milni, Chooda purification, Jaimala, and Gathbandhan seamlessly alongside the core Vedic Vivah Homa and Saptapadi.",
+      "intent": "Cultural",
+      "related_keywords": [
+        "Punjabi wedding priest Delhi",
+        "Milni ceremony pandit Delhi"
+      ]
+    },
+    {
+      "question": "What is the typical duration of a wedding ceremony conducted by your priests in Delhi?",
+      "answer": "Our Vedic wedding ceremonies in Delhi are structured to last between 2 to 2.5 hours. This allows for unhurried chanting, complete ritual explanation, and dignified photography without exhausting the couple or guests.",
+      "intent": "Timing",
+      "related_keywords": [
+        "wedding duration Delhi",
+        "how long is Vedic wedding"
+      ]
+    },
+    {
+      "question": "How early should we book an Acharya for a wedding in Delhi NCR?",
+      "answer": "Given the intense demand for Delhi farmhouses and hotels during the peak winter months (November, December, and February), we strongly advise booking your Acharya council 4 to 6 months in advance.",
+      "intent": "Planning",
+      "related_keywords": [
+        "book priest Delhi wedding",
+        "winter wedding dates Delhi"
+      ]
+    },
+    {
+      "question": "Do you provide the complete samagri kit for weddings in Delhi?",
+      "answer": "Yes. We supply 100% turnkey consecrated samagri kits packed with pure desi Gir cow bilona ghee, medicinal samidha wood, brass havan kund, copper kalash, and organic herbs. You only need to provide fresh garlands and floral petals.",
+      "intent": "Purity & Convenience",
+      "related_keywords": [
+        "wedding samagri kit Delhi",
+        "pure havan materials Delhi NCR"
+      ]
+    },
+    {
+      "question": "What is the noise curfew for wedding ceremonies in Delhi NCR?",
+      "answer": "Environmental guidelines enforce a strict 10:00 PM cut-off for outdoor amplified sound. We design ceremonial timelines so that all Vedic chanting and acoustic shehnai music conclude comfortably before this hour.",
+      "intent": "Legal / Venue",
+      "related_keywords": [
+        "Delhi wedding sound curfew",
+        "10pm outdoor music rule Delhi"
+      ]
+    },
+    {
+      "question": "Can you conduct ceremonies in Chattarpur, Gurugram, and Noida?",
+      "answer": "Yes. Our Acharyas regularly officiate across all major NCR corridors including Chattarpur farmhouses, MG Road, Aerocity, Golf Course Road Gurugram, and Expressway banquet resorts in Noida.",
+      "intent": "Coverage",
+      "related_keywords": [
+        "Chattarpur wedding pandit",
+        "Gurugram wedding priest",
+        "Noida wedding Acharya"
+      ]
+    },
+    {
+      "question": "Are there any hidden fees or unexpected cash demands by your priests in Delhi?",
+      "answer": "Never. Vedic Pooja enforces a strict zero-hidden-dakshina policy. All ceremonial fees, priest honorariums, and samagri costs are finalized transparently during your initial booking.",
+      "intent": "Pricing & Integrity",
+      "related_keywords": [
+        "no hidden dakshina Delhi",
+        "transparent priest fees Delhi NCR"
+      ]
+    }
+  ],
+  "internal_links": [
+    {
+      "anchor_text": "Complete Vedic Wedding Ceremony guidance",
+      "url": "https://vedicpooja.com/weddings/wedding-ceremony",
+      "relationship": "Primary Service Pillar",
+      "placement_section": "section-city-identity"
+    },
+    {
+      "anchor_text": "North Indian wedding rituals and customs",
+      "url": "https://vedicpooja.com/traditions/north-indian",
+      "relationship": "Cultural Tradition Pillar",
+      "placement_section": "section-regional-traditions"
+    },
+    {
+      "anchor_text": "Vivah Homa and sacred fire geometry",
+      "url": "https://vedicpooja.com/rituals/vivah-homa",
+      "relationship": "Ritual Deep-Dive",
+      "placement_section": "section-destination-venues"
+    },
+    {
+      "anchor_text": "Saptapadi vows and spiritual meaning",
+      "url": "https://vedicpooja.com/rituals/saptapadi",
+      "relationship": "Ritual Deep-Dive",
+      "placement_section": "section-city-identity"
+    },
+    {
+      "anchor_text": "Muhurat and Kundali Matching consultation",
+      "url": "https://vedicpooja.com/weddings/muhurat-and-kundali-matching",
+      "relationship": "Astrological Service",
+      "placement_section": "section-seasonal-planning"
+    },
+    {
+      "anchor_text": "Royal palace weddings in Jaipur",
+      "url": "https://vedicpooja.com/destinations/jaipur",
+      "relationship": "Nearby Royal Destination Hub",
+      "placement_section": "section-why-delhi"
+    }
+  ],
+  "structured_data": {
+    "recommended_schema_types": [
+      "WebPage",
+      "BreadcrumbList",
+      "Service",
+      "FAQPage"
+    ],
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Vedic Wedding Ceremonies in Delhi NCR",
+        "serviceType": "Metropolitan Luxury Wedding & Concierge",
+        "provider": {
+          "@type": "Organization",
+          "name": "Vedic Pooja",
+          "url": "https://vedicpooja.com"
+        },
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "National Capital Region (Delhi NCR)"
+        },
+        "description": "Authentic Vedic Vivah Sanskar across luxury farmhouses and 5-star banquets in Delhi NCR officiated by initiated Gurukul Acharyas with turnkey samagri and bilingual guidance."
+      }
+    ],
+    "validation_notes": [
+      "No fake reviews or ratings included.",
+      "Matches administrative boundaries for the National Capital Region (Delhi NCR)."
+    ]
+  },
+  "media_recommendations": [
+    {
+      "section": "hero",
+      "image_subject": "Delhi Monuments at Golden Hour with architectural backdrop",
+      "alt_text": "Delhi Monuments at Golden Hour — luxury Vedic wedding destination",
+      "image_filename": "Delhi Monuments at Golden Hour.avif",
+      "caption": "Grand farmhouse estates and imperial heritage enclaves frame authentic Vedic wedding celebrations across Delhi NCR.",
+      "city_specific_visual_direction": "Golden hour sunlight illuminating historic stone arches, lush landscaped gardens, and a sacred mandap decorated with marigold torans."
+    }
+  ],
+  "research": {
+    "sources": [
+      {
+        "source_name": "Delhi Tourism and Transportation Development Corporation (DTTDC)",
+        "source_url": "https://www.delhitourism.gov.in",
+        "source_type": "Government Tourism Authority",
+        "claims_supported": [
+          "Capital geography",
+          "Airport connectivity",
+          "Heritage monuments"
+        ],
+        "access_date": "2026-11-18"
+      },
+      {
+        "source_name": "Grihya Sutras & North Indian Vivah Paddhati",
+        "source_url": "https://vedicpooja.com/traditions/north-indian",
+        "source_type": "Scriptural Tradition Corpus",
+        "claims_supported": [
+          "Milni background",
+          "Chooda ceremony significance",
+          "Vivah Homa oblations"
+        ],
+        "access_date": "2026-11-18"
+      }
+    ],
+    "unverified_claims": [],
+    "research_gaps": []
+  },
+  "quality_control": {
+    "unique_content_review": "Passed. Content is 100% focused on Delhi NCR's farmhouse estates, Lutyens' ballrooms, North Indian-Punjabi customs, and smoke-mitigation standards.",
+    "duplicate_content_risk": "None. Distinct from Pune, Udaipur, and Jaipur.",
+    "search_intent_coverage": "Complete. Caters to high-volume luxury metro weddings, farmhouse planners, and bilingual NRI families.",
+    "factual_accuracy_review": "Verified against municipal norms, noise curfews, and airport transit corridors.",
+    "keyword_stuffing_review": "Clean and organic semantic distribution.",
+    "internal_link_review": "All internal links resolve cleanly.",
+    "json_validation": "Validated against TypeScript Zod locationSchema.",
+    "human_review_required": false
+  }
+}

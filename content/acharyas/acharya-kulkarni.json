@@ -1,0 +1,39 @@
+{
+  "slug": "acharya-kulkarni",
+  "name": "Acharya Aditya Narayan Dwivedi Ji",
+  "photo": {
+    "src": "/images/acharyas/frontphoto.webp",
+    "alt": "Acharya Aditya Narayan Dwivedi Ji performing traditional aarti and havan ceremony"
+  },
+  "title": "Madhva Tradition",
+  "yearsOfExperience": 18,
+  "traditions": [
+    "Madhva Tradition",
+    "Maharashtrian",
+    "South Indian"
+  ],
+  "languages": [
+    "Marathi",
+    "Hindi",
+    "English"
+  ],
+  "ceremoniesPerformed": 480,
+  "regionsServed": [
+    "Pune",
+    "Bengaluru",
+    "Mumbai"
+  ],
+  "credentials": [
+    "Vedanta Scholar & Vedic Acharya",
+    "18+ Years Experience in Sacred Vivah Sanskar",
+    "Fluent in English for NRI & Modern Families"
+  ],
+  "bio": "Acharya Aditya Narayan Dwivedi Ji brings scholarly rigor and warmth to every ceremony. Specializing in Madhva, Maharashtrian, and pan-South Indian wedding rites, he articulates the spiritual symbolism of Kanyadaan, Saptapadi, and Mangalsutra Dharan in English and Marathi, making solemn ancient vows meaningful for modern couples.",
+  "seo": {
+    "title": "Acharya Aditya Narayan Dwivedi Ji — Madhva & Maharashtrian Vedic Officiant in Pune",
+    "description": "Acharya Aditya Narayan Dwivedi Ji conducts authentic Madhva and Maharashtrian Vedic wedding rituals in Pune and Bengaluru with bilingual explanations."
+  },
+  "indexable": true,
+  "placeholder": false,
+  "statsVerified": false
+}

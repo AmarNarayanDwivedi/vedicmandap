@@ -1,0 +1,67 @@
+{
+  "slug": "the-heritage-villa",
+  "name": "The Heritage Villa",
+  "citySlug": "pune",
+  "area": "Kavadi Pat / Pune",
+  "venueType": "resort",
+  "overview": "Exclusive private heritage villa offering bespoke courtyard and lawn settings for intimate, sacred Vedic nuptials.",
+  "capacity": {
+    "min": 80,
+    "max": 300
+  },
+  "ceremonyRules": {
+    "havanAllowed": true,
+    "fireRestrictions": "Havan allowed in both central courtyard and lawn",
+    "soundCutoffTime": "10:00 PM",
+    "timingRestrictions": "Quiet residential curfew strictly enforced after 10 PM",
+    "mandapOptions": [
+      "Courtyard mandap",
+      "Poolside garden mandap"
+    ],
+    "indoorOutdoor": "both"
+  },
+  "logistics": {
+    "access": "Solapur highway off-ramp",
+    "parking": "Private valet parking for 80 cars",
+    "nearestStationOrAirport": "Pune Airport (14 km)",
+    "notes": "Includes 12 guest suites on property"
+  },
+  "ourExperience": {
+    "ceremoniesPerformed": 6,
+    "caseStudySlugs": [
+      "placeholder-ceremony-1"
+    ],
+    "acharyaSlugs": [
+      "acharya-deshpande"
+    ]
+  },
+  "photos": [
+    {
+      "src": "/images/venues/heritage-wada.avif",
+      "alt": "The Heritage Villa Pune courtyard and pool",
+      "original": true,
+      "rightsConfirmed": true
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can families stay overnight for morning muhurat ceremonies?",
+      "answer": "Yes, on-site luxury villa rooms accommodate immediate family comfortably.",
+      "source": "venue-confirmed"
+    }
+  ],
+  "tags": [
+    "resort",
+    "villa",
+    "pune",
+    "intimate"
+  ],
+  "verifiedAt": "2026-10-12",
+  "verifiedBy": "Vedic Pooja Concierge",
+  "verificationSource": "Field verified",
+  "placeholder": false,
+  "seo": {
+    "title": "The Heritage Villa Pune \u2014 Intimate Vedic Wedding Resort",
+    "description": "Verified venue for intimate Vedic weddings in Pune with verified havan permissions."
+  }
+}

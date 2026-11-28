@@ -1,0 +1,25 @@
+{
+  "slug": "antarpat",
+  "name": "Antarpat",
+  "directAnswer": "Antarpat is a distinctive Maharashtrian ritual where a white cloth is held between the bride and groom during the opening of the ceremony. At an auspicious moment, the cloth is removed and the couple sees each other for the first time in the sacred space, accompanied by the chanting of mantras and the sound of conch shells. TODO: replace with real copy.",
+  "meaning": "The Antarpat cloth symbolises the separation of the two individuals before they are united as one. Its removal marks the moment the couple's journey together truly begins. TODO: replace with real copy.",
+  "whenPerformed": "At the very beginning of the main Maharashtrian wedding ceremony, typically the first major ritual after the bride enters the mandap. TODO: replace.",
+  "procedure": [
+    "The bride and groom stand on opposite sides of the held cloth.",
+    "The Acharya recites the Muhurta shloka.",
+    "At the auspicious moment, the cloth is dropped.",
+    "The couple exchanges garlands (Jaimala / Mala Badal) and sees each other."
+  ],
+  "preparation": ["A clean white cloth held by family members", "Flower garlands for the couple"],
+  "samagri": ["White cloth (Antarpat)", "Flower garlands"],
+  "regionalVariations": [
+    { "region": "Maharashtra", "description": "Antarpat is specific to the Maharashtrian tradition. TODO: note any sub-regional variations within Maharashtra." }
+  ],
+  "relatedServiceSlugs": ["wedding-ceremony"],
+  "seo": {
+    "title": "Antarpat — The Maharashtrian Wedding Ritual Explained | Vedic Pooja",
+    "description": "Learn about Antarpat, the distinctive Maharashtrian wedding ritual — its meaning, procedure, and significance. TODO: replace with real description."
+  },
+  "indexable": true,
+  "placeholder": true
+}

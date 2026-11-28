@@ -1,0 +1,284 @@
+{
+  "manifest_version": "1.0",
+  "project": "Vedic Wedding & Pooja Location Content Engine",
+  "last_updated": "2026-11-23T00:23:00+05:30",
+  "word_count_threshold": 5000,
+  "headquarters": "pune",
+  "locations": [
+    {
+      "slug": "pune",
+      "name": "Pune",
+      "state": "Maharashtra",
+      "type": "Primary Headquarters & Cultural Core",
+      "url": "https://vedicpooja.com/destinations/pune",
+      "target_word_count": 5000,
+      "current_word_count": 6363,
+      "status": "completed",
+      "primary_keyword": "Vedic wedding ceremonies in Pune",
+      "secondary_keywords": [
+        "Pandit for marriage in Pune",
+        "Hindu wedding priest in Pune",
+        "Vivah Homa services Pune",
+        "Maharashtrian wedding Acharya Pune",
+        "Wedding pooja booking in Pune",
+        "Lagna muhurat consultation Pune",
+        "Gurukul pandit for wedding in Pune",
+        "Saptapadi ceremony pandit Pune"
+      ],
+      "multilingual_queries": [
+        "पुण्यात लग्नासाठी भटजी",
+        "पुणे विवाह संस्कार पंडित",
+        "विवाह पूजा विधी पुणे",
+        "shaadi ke liye pandit in pune",
+        "wedding pooja samagri pune"
+      ],
+      "services": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "completed_date": "2026-11-23",
+      "human_review_required": false
+    },
+    {
+      "slug": "mumbai",
+      "name": "Mumbai",
+      "state": "Maharashtra",
+      "type": "Major Metro Near Pune",
+      "url": "https://vedicpooja.com/destinations/mumbai",
+      "target_word_count": 5000,
+      "current_word_count": 5113,
+      "status": "completed",
+      "primary_keyword": "Vedic wedding ceremony in Mumbai",
+      "secondary_keywords": [
+        "Pandit for marriage in Mumbai",
+        "Hindu wedding priest in Mumbai",
+        "Vivah Homa services Mumbai",
+        "Maharashtrian wedding Acharya Mumbai",
+        "Gujarati wedding pandit Mumbai",
+        "Wedding pooja booking in Mumbai",
+        "Lagna muhurat consultation Mumbai"
+      ],
+      "multilingual_queries": [
+        "मुंबईत लग्नासाठी भटजी",
+        "मुंबई विवाह पूजा बुकिंग",
+        "शादी के लिए मुंबई में पंडित",
+        "shaadi ke liye pandit in mumbai"
+      ],
+      "services": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "completed_date": "2026-11-23",
+      "human_review_required": false
+    },
+    {
+      "slug": "lonavala",
+      "name": "Lonavala",
+      "state": "Maharashtra",
+      "type": "Hill Station Destination Near Pune",
+      "url": "https://vedicpooja.com/destinations/lonavala",
+      "target_word_count": 5000,
+      "current_word_count": 5061,
+      "status": "completed",
+      "primary_keyword": "Vedic destination wedding in Lonavala",
+      "secondary_keywords": [
+        "Pandit for marriage in Lonavala",
+        "Hindu wedding priest in Lonavala",
+        "Vivah Homa services Lonavala",
+        "Lonavala destination wedding pandit",
+        "Wedding pooja booking in Lonavala",
+        "Lagna muhurat consultation Lonavala"
+      ],
+      "multilingual_queries": [
+        "लोणावळ्यात लग्नासाठी भटजी",
+        "लोणावळा डेस्टिनेशन वेडिंग पंडित",
+        "शादी के लिए लोनावला में पंडित",
+        "shaadi ke liye pandit in lonavala"
+      ],
+      "services": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "completed_date": "2026-11-23",
+      "human_review_required": false
+    },
+    {
+      "slug": "mulshi",
+      "name": "Mulshi",
+      "state": "Maharashtra",
+      "type": "Lakefront Destination Near Pune",
+      "url": "https://vedicpooja.com/destinations/mulshi",
+      "target_word_count": 5000,
+      "current_word_count": 5035,
+      "status": "completed",
+      "primary_keyword": "Lakefront wedding ceremony in Mulshi",
+      "secondary_keywords": [
+        "Pandit for marriage in Mulshi",
+        "Hindu wedding priest in Mulshi",
+        "Vivah Homa services Mulshi",
+        "Mulshi destination wedding pandit",
+        "Wedding pooja booking in Mulshi",
+        "Lagna muhurat consultation Mulshi"
+      ],
+      "multilingual_queries": [
+        "मुळशीत लग्नासाठी भटजी",
+        "मुळशी लेकफ्रंट वेडिंग पंडित",
+        "शादी के लिए मुळशी में पंडित",
+        "shaadi ke liye pandit in mulshi"
+      ],
+      "services": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "completed_date": "2026-11-23",
+      "human_review_required": false
+    },
+    {
+      "slug": "alibaug",
+      "name": "Alibaug",
+      "state": "Maharashtra",
+      "type": "Coastal Destination Near Pune",
+      "url": "https://vedicpooja.com/destinations/alibaug",
+      "target_word_count": 5000,
+      "current_word_count": 5030,
+      "status": "completed",
+      "primary_keyword": "Vedic beach wedding ceremony in Alibaug",
+      "secondary_keywords": [
+        "Pandit for marriage in Alibaug",
+        "Hindu wedding priest in Alibaug",
+        "Vivah Homa services Alibaug",
+        "Alibaug destination wedding pandit",
+        "Wedding pooja booking in Alibaug",
+        "Lagna muhurat consultation Alibaug"
+      ],
+      "multilingual_queries": [
+        "अलिबागमध्ये लग्नासाठी भटजी",
+        "अलिबाग बीच डेस्टिनेशन वेडिंग पंडित",
+        "शादी के लिए अलिबाग में पंडित",
+        "shaadi ke liye pandit in alibaug"
+      ],
+      "services": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "completed_date": "2026-11-23",
+      "human_review_required": false
+    },
+    {
+      "slug": "mahabaleshwar",
+      "name": "Mahabaleshwar",
+      "state": "Maharashtra",
+      "type": "Sahyadri Destination Near Pune",
+      "url": "https://vedicpooja.com/destinations/mahabaleshwar",
+      "target_word_count": 5000,
+      "current_word_count": 5034,
+      "status": "completed",
+      "primary_keyword": "Destination wedding pooja Mahabaleshwar",
+      "secondary_keywords": [
+        "Pandit for marriage in Mahabaleshwar",
+        "Hindu wedding priest in Mahabaleshwar",
+        "Vivah Homa services Mahabaleshwar",
+        "Mahabaleshwar destination wedding pandit",
+        "Wedding pooja booking in Mahabaleshwar",
+        "Lagna muhurat consultation Mahabaleshwar"
+      ],
+      "multilingual_queries": [
+        "महाबळेश्वरमध्ये लग्नासाठी भटजी",
+        "महाबळेश्वर डेस्टिनेशन वेडिंग पंडित",
+        "शादी के लिए महाबलेश्वर में पंडित",
+        "shaadi ke liye pandit in mahabaleshwar"
+      ],
+      "services": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "completed_date": "2026-11-23",
+      "human_review_required": false
+    },
+    {
+      "slug": "nashik",
+      "name": "Nashik",
+      "state": "Maharashtra",
+      "type": "Sacred Pilgrimage City Near Pune",
+      "url": "https://vedicpooja.com/destinations/nashik",
+      "target_word_count": 5000,
+      "current_word_count": 5016,
+      "status": "completed",
+      "primary_keyword": "Vedic wedding ceremony in Nashik",
+      "secondary_keywords": [
+        "Pandit for marriage in Nashik",
+        "Hindu wedding priest in Nashik",
+        "Vivah Homa services Nashik",
+        "Nashik vineyard wedding pandit",
+        "Wedding pooja booking in Nashik",
+        "Lagna muhurat consultation Nashik"
+      ],
+      "multilingual_queries": [
+        "नाशिकमध्ये विवाहासाठी भटजी",
+        "नाशिक विवाह पूजा बुकिंग",
+        "शादी के लिए नासिक में पंडित",
+        "shaadi ke liye pandit in nashik"
+      ],
+      "services": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "completed_date": "2026-11-23",
+      "human_review_required": false
+    },
+    {
+      "slug": "shirdi",
+      "name": "Shirdi",
+      "state": "Maharashtra",
+      "type": "Temple Pilgrimage Town Near Pune",
+      "url": "https://vedicpooja.com/destinations/shirdi",
+      "target_word_count": 5000,
+      "current_word_count": 0,
+      "status": "pending",
+      "primary_keyword": "Vedic wedding blessings in Shirdi"
+    },
+    {
+      "slug": "satara-wai",
+      "name": "Satara & Wai",
+      "state": "Maharashtra",
+      "type": "Heritage Ghat Destination Near Pune",
+      "url": "https://vedicpooja.com/destinations/satara-wai",
+      "target_word_count": 5000,
+      "current_word_count": 0,
+      "status": "pending",
+      "primary_keyword": "Heritage wedding ceremony in Satara Wai"
+    },
+    {
+      "slug": "kolhapur",
+      "name": "Kolhapur",
+      "state": "Maharashtra",
+      "type": "Historic City Near Pune",
+      "url": "https://vedicpooja.com/destinations/kolhapur",
+      "target_word_count": 5000,
+      "current_word_count": 0,
+      "status": "pending",
+      "primary_keyword": "Vedic wedding ceremony in Kolhapur"
+    }
+  ]
+}

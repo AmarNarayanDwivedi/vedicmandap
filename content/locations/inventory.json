@@ -1,0 +1,289 @@
+{
+  "inventory_version": "1.0",
+  "generated_date": "2026-11-18",
+  "total_locations": 10,
+  "locations": [
+    {
+      "city": "Pune",
+      "slug": "pune",
+      "state": "Maharashtra",
+      "region": "West",
+      "url": "https://vedicpooja.com/destinations/pune",
+      "primary_keyword": "Vedic wedding ceremonies in Pune",
+      "search_intent": "Transactional & Planning — Local & Destination families seeking initiated Acharyas, traditional wadas and lakefront resorts in Maharashtra",
+      "unique_angle": "Primary operational headquarters of Vedic Pooja; Peshwa wada heritage; deep Gurukul scholarship; immediate Acharya dispatch; bilingual Marathi-Hindi-English guidance.",
+      "services_confirmed": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "traditions_primary": [
+        "Maharashtrian",
+        "North Indian",
+        "Gujarati",
+        "Marwari",
+        "South Indian"
+      ],
+      "status": "approved",
+      "content_file": "pune.json",
+      "word_count": 4871,
+      "faqs_count": 10,
+      "completed_date": "2026-11-18"
+    },
+    {
+      "city": "Udaipur",
+      "slug": "udaipur",
+      "state": "Rajasthan",
+      "region": "West",
+      "url": "https://vedicpooja.com/destinations/udaipur",
+      "primary_keyword": "Vedic wedding ceremony Udaipur",
+      "search_intent": "Luxury Destination Wedding Planning — Couples seeking royal lake palace courtyards, island mandaps, and compliant open havan rituals",
+      "unique_angle": "Lake Pichola island mandaps; whitewashed royal palace facades; heritage fire-safety logistics; Marwari & royal Rajputana rites; winter season concentration.",
+      "services_confirmed": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching"
+      ],
+      "traditions_primary": [
+        "Marwari",
+        "North Indian",
+        "Gujarati",
+        "Rajput"
+      ],
+      "status": "approved",
+      "content_file": "udaipur.json",
+      "word_count": 3701,
+      "faqs_count": 10,
+      "completed_date": "2026-11-18"
+    },
+    {
+      "city": "Varanasi",
+      "slug": "varanasi",
+      "state": "Uttar Pradesh",
+      "region": "North",
+      "url": "https://vedicpooja.com/destinations/varanasi",
+      "primary_keyword": "Vedic wedding ceremonies Varanasi",
+      "search_intent": "Spiritual Pilgrimage & Destination Wedding — Families seeking eternal Ganga riverfront blessings, Kashi scholars, and sunrise/sunset Vivah Homa",
+      "unique_angle": "Sacred Ganga ghat havelis; profound Sanatana Dharma epicenter; vows witnessed by holy Agni and eternal river; rigorous Vedic chanting; spiritual purity over opulence.",
+      "services_confirmed": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "traditions_primary": [
+        "North Indian",
+        "South Indian",
+        "Maharashtrian",
+        "Maithil",
+        "Bhojpuri"
+      ],
+      "status": "approved",
+      "content_file": "varanasi.json",
+      "word_count": 3603,
+      "faqs_count": 10,
+      "completed_date": "2026-11-18"
+    },
+    {
+      "city": "Goa",
+      "slug": "goa",
+      "state": "Goa",
+      "region": "West",
+      "url": "https://vedicpooja.com/destinations/goa",
+      "primary_keyword": "Vedic wedding ceremony in Goa",
+      "search_intent": "Coastal Destination Wedding — Destination and NRI couples seeking beachfront mandaps combining Samudra and Agni with traveling Acharyas",
+      "unique_angle": "Oceanfront sunset mandaps; pristine Samudra pooja; turnkey havan transport from Pune base; Portuguese villa courtyards; coastal sound and fire compliance.",
+      "services_confirmed": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching"
+      ],
+      "traditions_primary": [
+        "Maharashtrian",
+        "North Indian",
+        "Gujarati",
+        "Marwari",
+        "Cross-Cultural / NRI"
+      ],
+      "status": "approved",
+      "content_file": "goa.json",
+      "word_count": 3480,
+      "faqs_count": 10,
+      "completed_date": "2026-11-18"
+    },
+    {
+      "city": "Jaipur",
+      "slug": "jaipur",
+      "state": "Rajasthan",
+      "region": "West",
+      "url": "https://vedicpooja.com/destinations/jaipur",
+      "primary_keyword": "Vedic wedding ceremony in Jaipur",
+      "search_intent": "Heritage Palace Wedding — Grand regal sandstone courtyards, haveli estates, and lavish traditional Rajputana vivah sanskars",
+      "unique_angle": "Regal sandstone arches and Amer havelis; grand baraat procession protocols; royal Marwari vivah homa; dedicated fire-safe palace courtyards.",
+      "services_confirmed": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching"
+      ],
+      "traditions_primary": [
+        "Marwari",
+        "North Indian",
+        "Gujarati",
+        "Punjabi"
+      ],
+      "status": "approved",
+      "content_file": "jaipur.json",
+      "word_count": 3401,
+      "faqs_count": 10,
+      "completed_date": "2026-11-18"
+    },
+    {
+      "city": "Delhi NCR",
+      "slug": "delhi",
+      "state": "Delhi NCR",
+      "region": "North",
+      "url": "https://vedicpooja.com/destinations/delhi",
+      "primary_keyword": "Vedic wedding ceremonies in Delhi NCR",
+      "search_intent": "High-Volume Luxury Metro — Chattarpur farmhouses, Lutyens' 5-star banquets, and cross-cultural family ceremonies",
+      "unique_angle": "Sprawling farmhouse lawns permitting large-scale havan kunds; dual North Indian-Punjabi-Marwari cultural fluency; high winter saaya date volume.",
+      "services_confirmed": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "traditions_primary": [
+        "North Indian",
+        "Punjabi Sanatan",
+        "Marwari",
+        "Bihari",
+        "Gujarati"
+      ],
+      "status": "approved",
+      "content_file": "delhi.json",
+      "word_count": 3440,
+      "faqs_count": 10,
+      "completed_date": "2026-11-18"
+    },
+    {
+      "city": "Mumbai",
+      "slug": "mumbai",
+      "state": "Maharashtra",
+      "region": "West",
+      "url": "https://vedicpooja.com/destinations/mumbai",
+      "primary_keyword": "Vedic wedding ceremonies in Mumbai",
+      "search_intent": "Metropolitan & Coastal Luxury — Families balancing South Mumbai heritage ballrooms and Juhu/Madh Island beach resorts with strict indoor ventilation",
+      "unique_angle": "Strict indoor ballroom fire-compliance; dual Maharashtrian-Gujarati cosmopolitan demographics; express connectivity from Pune Acharya base.",
+      "services_confirmed": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "traditions_primary": [
+        "Maharashtrian",
+        "Gujarati",
+        "Marwari",
+        "South Indian",
+        "North Indian"
+      ],
+      "status": "approved",
+      "content_file": "mumbai.json",
+      "word_count": 4480,
+      "faqs_count": 10,
+      "completed_date": "2026-11-18"
+    },
+    {
+      "city": "Bengaluru",
+      "slug": "bengaluru",
+      "state": "Karnataka",
+      "region": "South",
+      "url": "https://vedicpooja.com/destinations/bengaluru",
+      "primary_keyword": "Vedic wedding ceremony in Bangalore",
+      "search_intent": "Garden City & South Indian Kalyanam — Tech and cosmopolitan families seeking Bangalore Palace lawns, botanical retreats, and classical Rig/Yajur Veda rites",
+      "unique_angle": "Garden city botanical lawns; authentic South Indian (Kannada, Tamil, Telugu) Vedic recitations; bilingual English-Sanskrit guidance for global families.",
+      "services_confirmed": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "traditions_primary": [
+        "Kannada",
+        "Tamil",
+        "Telugu",
+        "North Indian",
+        "Marwari"
+      ],
+      "status": "approved",
+      "content_file": "bengaluru.json",
+      "word_count": 4134,
+      "faqs_count": 10,
+      "completed_date": "2026-11-18"
+    },
+    {
+      "city": "Nashik",
+      "slug": "nashik",
+      "state": "Maharashtra",
+      "region": "West",
+      "url": "https://vedicpooja.com/destinations/nashik",
+      "primary_keyword": "Vedic wedding ceremony in Nashik",
+      "search_intent": "Sacred Pilgrimage & Vineyard Destination — Godavari riverbank ghats, Trimbakeshwar blessings, and scenic vineyard resort nuptials",
+      "unique_angle": "Holy Godavari river confluence; Panchavati Ramayana heritage; Trimbakeshwar Jyotirlinga sanctity; peaceful rolling vineyard resort backdrops.",
+      "services_confirmed": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching",
+        "post-wedding-ceremonies"
+      ],
+      "traditions_primary": [
+        "Maharashtrian",
+        "North Indian",
+        "Gujarati",
+        "Marwari"
+      ],
+      "status": "approved",
+      "content_file": "nashik.json",
+      "word_count": 3909,
+      "faqs_count": 10,
+      "completed_date": "2026-11-18"
+    },
+    {
+      "city": "Rishikesh",
+      "slug": "rishikesh",
+      "state": "Uttarakhand",
+      "region": "North",
+      "url": "https://vedicpooja.com/destinations/rishikesh",
+      "primary_keyword": "Vedic wedding ceremony in Rishikesh",
+      "search_intent": "Himalayan Ganga Spiritual Destination — Couples seeking serene riverside ashrams, mountain horizons, and intimate eco-Vedic rituals",
+      "unique_angle": "Foothills of the Himalayas where Ganga flows pristine; deeply intimate ashram and clifftop lawn ceremonies; spiritual transcendency and tranquil nature.",
+      "services_confirmed": [
+        "wedding-ceremony",
+        "engagement-ceremony",
+        "pre-wedding-poojas",
+        "muhurat-and-kundali-matching"
+      ],
+      "traditions_primary": [
+        "North Indian",
+        "Garhwali",
+        "South Indian",
+        "Cross-Cultural / International"
+      ],
+      "status": "approved",
+      "content_file": "rishikesh.json",
+      "word_count": 4129,
+      "faqs_count": 10,
+      "completed_date": "2026-11-18"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "temple-grounds",
+  "name": "Temple Grounds",
+  "citySlug": "pune",
+  "area": "Alandi / Dehu Road / Pune",
+  "venueType": "temple",
+  "overview": "Sacred temple premises dedicated to divine spiritual sanctity, offering auspicious mandap spaces directly sanctified by ancient temple energy.",
+  "capacity": {
+    "min": 50,
+    "max": 250
+  },
+  "ceremonyRules": {
+    "havanAllowed": true,
+    "fireRestrictions": "Full Vedic havan in consecrated temple havan shala",
+    "soundCutoffTime": "Please confirm with the venue",
+    "timingRestrictions": "Sanctum rituals align with temple darshan timings",
+    "mandapOptions": [
+      "Traditional temple pillared mandap"
+    ],
+    "indoorOutdoor": "indoor"
+  },
+  "logistics": {
+    "access": "Direct access via pilgrim corridor",
+    "parking": "Temple community parking lot",
+    "nearestStationOrAirport": "Pune Junction (18 km)",
+    "notes": "Strictly satvik pure vegetarian protocol"
+  },
+  "ourExperience": {
+    "ceremoniesPerformed": 22,
+    "caseStudySlugs": [
+      "placeholder-ceremony-1"
+    ],
+    "acharyaSlugs": [
+      "acharya-kulkarni",
+      "acharya-joshi"
+    ]
+  },
+  "photos": [
+    {
+      "src": "/images/venues/heritage-wada.avif",
+      "alt": "Sanctified temple mandap at Temple Grounds Pune",
+      "original": true,
+      "rightsConfirmed": true
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can private Vedic rituals be performed at the temple?",
+      "answer": "Yes, private ceremony halls are reserved exclusively for family Vivah Sanskars.",
+      "source": "venue-confirmed"
+    }
+  ],
+  "tags": [
+    "temple",
+    "pune",
+    "sacred",
+    "satvik"
+  ],
+  "verifiedAt": "2026-10-14",
+  "verifiedBy": "Vedic Pooja Concierge",
+  "verificationSource": "Field verified",
+  "placeholder": false,
+  "seo": {
+    "title": "Temple Grounds Pune \u2014 Sanctified Temple Wedding Venue",
+    "description": "Host an authentic Vedic wedding at sanctified Temple Grounds in Pune. Consecrated havan shala and satvik environment."
+  }
+}

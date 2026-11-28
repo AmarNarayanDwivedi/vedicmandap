@@ -1,0 +1,25 @@
+{
+  "slug": "mangalsutra",
+  "name": "Mangalsutra Dharan",
+  "directAnswer": "The Mangalsutra Dharan is the moment the groom ties the sacred gold and black-beaded necklace (Mangalsutra) around the bride's neck, making her his wife in the eyes of the divine. It is one of the most emotionally significant moments of the wedding ceremony. TODO: replace with real copy.",
+  "meaning": "The Mangalsutra is a symbol of the sacred bond between husband and wife — the black beads ward off evil, and the gold represents auspiciousness and prosperity. Its tying marks the formal completion of the union. TODO: replace with real copy.",
+  "whenPerformed": "Toward the end of the main wedding ceremony, typically after the Saptapadi, during the exchange of formal wedding symbols. TODO: replace.",
+  "procedure": [
+    "The groom holds the Mangalsutra and the Acharya recites the Dharan mantra.",
+    "The groom ties the Mangalsutra around the bride's neck three times (one knot per tie).",
+    "Family members shower blessings with akshat and flowers."
+  ],
+  "preparation": ["The Mangalsutra (provided by the family)", "Akshat (unbroken rice) and flowers for blessing"],
+  "samagri": ["Mangalsutra", "Akshat", "Flowers", "Kumkum"],
+  "regionalVariations": [
+    { "region": "Maharashtra", "description": "The Mangalsutra design differs — the Maharashtrian Vati/Wati pattern is distinct from North Indian designs. TODO: verify." },
+    { "region": "South India", "description": "The equivalent is the Thaali, tied by the groom during the Thaali Kettu ceremony. TODO: verify mantra variations." }
+  ],
+  "relatedServiceSlugs": ["wedding-ceremony"],
+  "seo": {
+    "title": "Mangalsutra Dharan — Meaning, Ritual & Significance | Vedic Pooja",
+    "description": "Learn about the Mangalsutra Dharan ritual — what it means, how it is performed, and regional variations across Vedic wedding traditions. TODO: replace."
+  },
+  "indexable": true,
+  "placeholder": true
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "acharya-sharma",
+  "name": "Acharya Aditya Narayan Dwivedi",
+  "photo": {
+    "src": "/images/acharyas/frontphoto.webp",
+    "alt": "Acharya Aditya Narayan Dwivedi — Senior Head Vedic Acharya"
+  },
+  "title": "Senior Head Vedic Acharya · 12+ Years Experience",
+  "yearsOfExperience": 12,
+  "traditions": [
+    "Rig Veda",
+    "Shukla Yajur Veda",
+    "North Indian",
+    "Maharashtrian"
+  ],
+  "languages": [
+    "Sanskrit",
+    "Hindi",
+    "English",
+    "Marathi"
+  ],
+  "ceremoniesPerformed": 500,
+  "regionsServed": [
+    "Pune",
+    "Mumbai",
+    "Varanasi",
+    "Pan-India"
+  ],
+  "credentials": [
+    "12+ Years of Dedicated Vedic Ceremony Experience",
+    "Trusted by 500+ Families Across India",
+    "Specialist in Bilingual Sanskrit & English/Hindi Rituals"
+  ],
+  "bio": "With 12+ years of experience and 500+ sacred weddings served across India, Acharya Aditya Narayan Dwivedi leads a trusted team of traditionally initiated Acharyas. He ensures every ceremony blends strict Shastric authenticity, pure cow-ghee samagri, and clear bilingual explanations for all generations.",
+  "seo": {
+    "title": "Acharya Aditya Narayan Dwivedi — Senior Head Vedic Acharya",
+    "description": "Book Acharya Aditya Narayan Dwivedi (12+ years experience, 500+ weddings served) and his team of initiated Acharyas for authentic Vedic wedding ceremonies and poojas across India."
+  },
+  "indexable": true,
+  "placeholder": false,
+  "statsVerified": false
+}

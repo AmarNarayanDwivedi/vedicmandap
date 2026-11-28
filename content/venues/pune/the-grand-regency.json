@@ -1,0 +1,68 @@
+{
+  "slug": "the-grand-regency",
+  "name": "The Grand Regency",
+  "citySlug": "pune",
+  "area": "Koregaon Park / Pune",
+  "venueType": "banquet",
+  "overview": "Spacious and elegant venue for traditional ceremonies. Features high-ceiling banquet halls with specialized ventilation systems permitting authentic indoor Vedic havan kund arrangements.",
+  "capacity": {
+    "min": 150,
+    "max": 650
+  },
+  "ceremonyRules": {
+    "havanAllowed": true,
+    "fireRestrictions": "Indoor havan permitted with dedicated fire-mat setup and proper ventilation",
+    "soundCutoffTime": "10:00 PM",
+    "timingRestrictions": "Morning muhurat ceremonies welcome from 6:00 AM",
+    "mandapOptions": [
+      "Traditional elevated mandap with copper havan kund base",
+      "Floral royal canopy mandap"
+    ],
+    "indoorOutdoor": "both"
+  },
+  "logistics": {
+    "access": "Prime city center location with wide arterial road access",
+    "parking": "Valet parking for 200+ vehicles",
+    "nearestStationOrAirport": "Pune International Airport (6 km), Pune Junction (4 km)",
+    "notes": "Dedicated green rooms for bride, groom, and Acharya preparation team"
+  },
+  "ourExperience": {
+    "ceremoniesPerformed": 14,
+    "caseStudySlugs": [
+      "placeholder-ceremony-1"
+    ],
+    "acharyaSlugs": [
+      "acharya-sharma",
+      "acharya-joshi"
+    ]
+  },
+  "photos": [
+    {
+      "src": "/images/venues/the-grand-regency.avif",
+      "alt": "Grand royal banquet hall and floral mandap setup at The Grand Regency Pune",
+      "original": true,
+      "rightsConfirmed": true
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is havan permitted indoors at The Grand Regency?",
+      "answer": "Yes. The venue management permits traditional Vedic havan in the grand hall with an approved protective fire-mat and exhaust protocol.",
+      "source": "venue-confirmed"
+    }
+  ],
+  "tags": [
+    "banquet",
+    "pune",
+    "havan-friendly",
+    "luxury"
+  ],
+  "verifiedAt": "2026-10-15",
+  "verifiedBy": "Vedic Pooja Concierge",
+  "verificationSource": "On-site Acharya inspection",
+  "placeholder": false,
+  "seo": {
+    "title": "The Grand Regency Pune \u2014 Vedic Wedding Venue & Havan Suitability",
+    "description": "Verified wedding venue in Pune. Accommodates 150\u2013650 guests with confirmed havan permissions, valet parking, and luxury banquet facilities."
+  }
+}

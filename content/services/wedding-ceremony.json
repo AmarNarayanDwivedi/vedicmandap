@@ -1,0 +1,222 @@
+{
+  "slug": "wedding-ceremony",
+  "title": "Vedic Wedding Ceremony (Vivah Sanskar)",
+  "shortTitle": "Wedding",
+  "alsoKnownAs": "Vivah Sanskar, Hindu Wedding Pooja, Lagna Vidhi, Kalyana Mahotsavam, Lagan, Shubh Vivah, Shadi Phera Vidhi",
+  "directAnswer": "The Vedic Vivah Sanskar is a sacred, multi-step ceremony in which two individuals — and their families — enter a lifelong spiritual covenant witnessed by Agni (the sacred fire), the Saptarishi stars, and the assembled family. Performed with authentic Sanskrit mantras, the ceremony typically spans three to four hours and encompasses Ganesh Pujan, Kanyadaan, Hasta Milap, the Vivah Homa, Saptapadi (Seven Steps), Mangalsutra Dharan, and Sindoor Daan.",
+  "summary": "A complete Vedic Vivah ceremony presided over by our experienced Acharyas — from Ganesh Pujan to the final Aashirvad. Every ritual is conducted in proper Sanskrit with bilingual explanations so family members across generations can participate meaningfully.",
+  "whoItIsFor": "Couples of any regional Hindu tradition seeking an authentic, scripture-based Vivah Sanskar — whether in Maharashtra, North India, Gujarat, Rajasthan, or South India. Also highly suitable for NRI families returning to India for the ceremony.",
+  "whenPerformed": "On the wedding day during the auspicious Vivah Muhurat — the precise window determined by the Acharya from the couple's kundali and regional panchang. The ceremony is timed so the Saptapadi occurs during the most auspicious lagna.",
+  "whyPerformed": "Marriage in the Vedic tradition (Vivah Sanskar) is one of the sixteen Shodash Samskaras — a sacred rite of passage that establishes the couple's Dharmapatni and Dharmapati relationship. The Agni is both witness and purifier; the mantras invoke cosmic energies to bless the union for seven lifetimes.",
+  "ritualSequence": [
+    { "step": 1, "name": "Ganesh Pujan & Kalash Sthapana", "description": "Invocation of Lord Ganesha to remove obstacles, followed by establishment of the sacred water vessel representing all tirthas.", "duration": "20–30 min" },
+    { "step": 2, "name": "Var Puja (Groom's Welcome)", "description": "The bride's family formally welcomes the groom with Panchamrit abhishek, Tilak, and gifts — a moment of deep family connection.", "duration": "15–20 min" },
+    { "step": 3, "name": "Madhuparka & Antarpat", "description": "The groom is offered Madhuparka (honey and ghee mixture) as a symbol of respect. An Antarpat cloth separates bride and groom until the Shubha Muhurat.", "duration": "10 min" },
+    { "step": 4, "name": "Kanyadaan", "description": "The bride's parents place her hand in the groom's, formally entrusting her care. One of the most moving and sacred moments of the entire ceremony.", "duration": "15–20 min" },
+    { "step": 5, "name": "Hasta Milap & Vivah Homa", "description": "The couple's hands are joined with a sacred thread (Gath Bandhan). The Vivah Homa fire is kindled and oblations are offered with Vedic mantras.", "duration": "30–45 min" },
+    { "step": 6, "name": "Saptapadi (The Seven Steps)", "description": "The most legally and spiritually significant rite — the couple takes seven vows around the sacred fire, each step binding them to a shared dharmic commitment.", "duration": "20–30 min" },
+    { "step": 7, "name": "Mangalsutra Dharan & Sindoor Daan", "description": "The groom places the Mangalsutra around the bride's neck and applies Sindoor — publicly declaring the sacred union.", "duration": "10 min" },
+    { "step": 8, "name": "Aashirvad & Purna Ahuti", "description": "The final offering to the sacred fire, followed by family blessings and the Acharya's Vedic benediction for the couple's life ahead.", "duration": "15–20 min" }
+  ],
+  "duration": "3–4 hours",
+  "acharyaCount": "1–2 Acharyas",
+  "samagriIncluded": [
+    "Havan Samagri (pure organic)",
+    "Pure cow's ghee",
+    "Kalash and accessories",
+    "Sacred red thread (Mauli)",
+    "Akshat, Kumkum, Turmeric",
+    "Puja thali with Panchamrit ingredients",
+    "Mangalsutra (client to provide)",
+    "Sindoor (client to provide)"
+  ],
+  "whatsIncluded": [
+    "Full ceremony coordination by our Acharya team",
+    "Pre-ceremony muhurat and date consultation",
+    "All puja samagri except fresh flowers, fruits, and Mangalsutra",
+    "Bilingual explanations throughout (English + Hindi or Marathi)",
+    "Ceremony dossier sent one week before the event",
+    "Gotra-specific mantra customization",
+    "Post-ceremony blessings and guidance"
+  ],
+  "startingPrice": {
+    "amount": 11000,
+    "currency": "INR",
+    "note": "Starting investment for the Core Vivah package. We offer three transparent tiers: ₹11,000 Core Vivah, ₹31,000 Wedding & Muhurat, and ₹51,000 Complete Wedding Suite. Final dakshina depends on ceremony scale, city, tradition complexity, and number of Acharyas."
+  },
+  "priceFactors": [
+    "City and travel distance from Pune",
+    "Number of Acharyas required",
+    "Ceremony duration and complexity",
+    "Regional tradition (Maharashtrian, North Indian, Marwari etc.)",
+    "Venue logistics and access"
+  ],
+  "faqIds": [
+    "what-is-included-in-the-package",
+    "can-we-customize-the-rituals",
+    "do-you-provide-acharyas-at-my-location",
+    "how-early-should-we-book",
+    "assist-venue-decoration-arrangements"
+  ],
+  "relatedServiceSlugs": ["pre-wedding-poojas", "engagement-ceremony", "post-wedding-ceremonies"],
+  "relatedRitualSlugs": ["saptapadi", "vivah-homa", "kanyadaan"],
+  "relatedTraditionSlugs": ["maharashtrian", "north-indian", "marwari"],
+  "acharyaSlugs": ["acharya-sharma"],
+  "ceremonySlugs": [],
+  "heroImage": {
+    "src": "/images/services/service-vivah.avif",
+    "alt": "Sacred Vivah Homa — couple performing the seven steps around the holy fire",
+    "aiGenerated": true,
+    "placeholder": false
+  },
+  "seo": {
+    "title": "Vedic Wedding Ceremony (Vivah Sanskar) — Complete Shastric Rites | Vedic Pooja",
+    "description": "A complete Vedic Vivah Sanskar conducted by traditionally initiated Acharyas. Saptapadi, Kanyadaan, Vivah Homa and all sixteen rites — performed with bilingual explanations across India."
+  },
+  "longFormSections": [
+    {
+      "eyebrow": "Shastric Foundation",
+      "heading": "Vivah Sanskar Among the Sixteen Samskaras: Rig Veda and Shukla Yajur Veda Lineage",
+      "paragraphs": [
+        "Within the classical architecture of the Shodash Samskaras, the Vivah Sanskar stands as the pivotal threshold transitioning an individual from Brahmacharya into Grihasthashrama—the householder stage that sustains society, dharma, and ancestral continuity. Unlike a purely contractual civil union, Vedic marriage is conceived as a cosmic and spiritual alignment of two souls, witnessed by Agni, Surya, Soma, and the Saptarishis. Our Gurukul-initiated Acharyas draw directly from the Rig Veda (specifically the Suryaa Sukta, Rig Veda 10.85) and the Shukla Yajur Veda Samhita, alongside the Grihya Sutras of Ashvalayana, Paraskara, and Apastamba, ensuring every mantra chanted under the mandap carries unbroken scriptural authority.",
+        "In the Rig Vedic hymns, marriage is articulated as a partnership of equals—'Samrajni shvasure bhava'—honoring the bride as the sovereign steward of the household alongside the groom as Dharmapati. During the Vivah Homa, specific Aajya-ahutis (clarified butter oblations) are offered into the consecrated fire while reciting verses from the Shukla Yajur Veda that invoke harmony of mind, shared prosperity, longevity, and spiritual resilience. Rather than rushing through abbreviated chants, our Acharyas maintain proper swara (intonation) and chhandas (meter), preserving the acoustic potency of Sanskrit while keeping the ceremony engaging and dignified.",
+        "Every couple's Vedic wedding begins with a customized Sankalpa that weaves together the bride's and groom's Nakshatras, Rashis, Gotras, and three generations of ancestral Pravara lineages. Whether your family follows the Shukla Yajur Veda Madhyandina Shakha prevalent across North and Central India, or the Rig Veda Ashvalayana Shakha cherished in Maharashtra and parts of the South, our scholars calibrate the exact ritual sequence to honor your ancestral kulachara without compromise."
+      ]
+    },
+    {
+      "eyebrow": "Pan-India Regional Traditions",
+      "heading": "Maharashtrian Lagna, North Indian Phere, Gujarati Hastamelap, and South Indian Muhurtham",
+      "paragraphs": [
+        "India's regional wedding traditions are radiant expressions of the same Vedic root, and our Pan-India Acharya panel is fluent across all major regional customs. In a traditional Maharashtrian Lagna, the ceremony centers on the Antarpat—the auspicious silk cloth held between the bride and groom—while elders shower Akshat during the eight resonant Mangalashtak stanzas culminating at the exact Goraj or Abhijit Muhurat. Following the dropping of the Antarpat, Kanyadaan, Vivah Homa, Lajahoma, and Saptapadi unfold in serene daytime elegance, accompanied by the tying of the Mangalsutra and Jhal Phiravane.",
+        "By contrast, North Indian, Punjabi, and Marwari weddings feature the vibrant Baraat arrival, Milni between both families, Jaimala, and Madhuparka reception before the couple enters the mandap for Kanyadaan and the four or seven Phere around the sacred fire. Meanwhile, Gujarati weddings highlight the joyful Ponkhana welcome, Madhuparka, Kanya Agaman, and the deeply symbolic Hastamelap—where the couple's hands are joined with a white cloth and sacred thread while reciting the Mangalashtak—followed by four Mangalpheras representing Dharma, Artha, Kama, and Moksha.",
+        "For South Indian Tamil, Telugu, and Kannada Muhurthams, our Acharyas seamlessly coordinate Kashi Yatra, Oonjal (swing ceremony), Kanyadaanam, Jeelakarra Bellam (cumin and jaggery paste placed on the couple's heads at the exact Muhurtham), Mangalya Dharanam with three sacred knots, and Saptapadi. When two families from different regions unite in an intercultural wedding, we design a harmonious blended sequence that honors both lineages respectfully."
+      ]
+    },
+    {
+      "eyebrow": "Pre-Ceremony Preparation",
+      "heading": "Pre-Ceremony Family Briefing, Gotra Verification, and Ceremony Dossier",
+      "paragraphs": [
+        "A serene, unhurried wedding morning begins days before the mandap is lit. One week prior to your wedding, our lead Acharya conducts a dedicated pre-ceremony family briefing—via video call for destination or NRI families, or in person in Pune and Mumbai—bringing together both sets of parents and the bride and groom. During this session, we verify the exact Gotras, Nakshatras, and ancestral names for the Sankalpa, clarify who will sit for Kanyadaan, and walk through the physical seating plan around the havan kund.",
+        "Following the briefing, you receive a bespoke digital Ceremony Dossier detailing the step-by-step timeline, exact Muhurat window, attire and footwear etiquette near the sacred fire, and a curated checklist of fresh items (such as garlands, coconuts, betel leaves, and Mangalsutra) that the family provides. This eliminates last-minute confusion among uncles, aunts, and wedding planners on the wedding morning, allowing parents to remain emotionally present during Kanyadaan and Aashirvad rather than scrambling for missing puja items.",
+        "For destination weddings in Udaipur, Goa, Lonavala, Jaipur, or Mahabaleshwar, our Acharyas also coordinate directly with your hospitality and decor teams 24 hours in advance. We inspect the mandap dimensions, wind direction for outdoor sea-facing or lakeside venues, microphone placement for crisp audio, and seating ergonomics so elderly grandparents can participate comfortably throughout the ceremony."
+      ]
+    },
+    {
+      "eyebrow": "Cosmopolitan & NRI Experience",
+      "heading": "Bilingual English, Hindi, and Marathi Vow Explanations for Global Guests",
+      "paragraphs": [
+        "Modern Indian weddings frequently gather guests across three generations and multiple continents—from traditional grandparents who expect pristine Sanskrit pronunciation to cousins, international friends, and in-laws who may be witnessing a Hindu Vivah Sanskar for the very first time. Without thoughtful translation, even the most sacred rites can feel opaque to younger or non-Hindi-speaking attendees, leading to chatter in the audience during pivotal moments like Kanyadaan and Saptapadi.",
+        "Our Acharyas are specially trained in bilingual and trilingual ceremonial narration. Immediately after chanting each Sanskrit mantra, the Acharya pauses briefly to offer a warm, articulate explanation in English alongside Hindi or Marathi. When the groom holds the bride's hand during Panigrahana, guests learn the poetic promise of lifelong companionship; when the couple steps onto the seven rice mounds of Saptapadi, every attendee hears the exact ethical commitment behind each step—nourishment, strength, shared wealth, family harmony, progeny, health, and eternal friendship.",
+        "For NRI couples or intercultural marriages involving non-Hindu guests, we can also provide printed or QR-linked bilingual ritual guides placed on guest chairs. This thoughtful bridge transforms passive spectators into deeply moved participants, creating an atmosphere of reverence, warmth, and shared joy under the mandap."
+      ]
+    },
+    {
+      "eyebrow": "Venue & Safety Standards",
+      "heading": "Low-Smoke Hotel Ballroom Compliance and Eco-Conscious Havan Engineering",
+      "paragraphs": [
+        "Five-star hotels, heritage palaces, and enclosed banquet halls enforce strict fire-safety regulations regarding smoke detectors, sprinklers, and marble floor protection. Traditional open-wood fires using damp mango twigs or commercial synthetic camphor frequently trigger building alarms, forcing ceremonies to halt mid-ritual. Having officiated hundreds of ceremonies at premier hospitality venues across Mumbai, Pune, Delhi NCR, Bengaluru, and Goa, our team has perfected a hotel-compliant, ultra-low-smoke havan methodology.",
+        "We utilize a double-walled copper or brass havan kund elevated on a heat-insulated brass base, paired with kiln-dried, resin-free mango and pipal wood chips, pure A2 cow's ghee, and bespoke organic herbal samagri free of artificial fragrances or chemical binders. When fed in measured, disciplined ahutis as prescribed by the Shastras, the sacred fire burns brightly and cleanly with minimal upward smoke plume, keeping indoor air crisp and comfortable for guests seated in the front rows.",
+        "Before the ceremony begins, our assistant Acharya coordinates with the hotel's engineering and banquet captain to confirm fire-extinguisher standby placement, heat-shield mats beneath the kund, and optimal ventilation or exhaust airflow. Whether your Vivah takes place in an air-conditioned ballroom, a glass conservatory, or a breezy coastal lawn, the Agni remains vibrant, sacred, and completely compliant with venue safety protocols."
+      ]
+    },
+    {
+      "eyebrow": "Sacred Milestones",
+      "heading": "Inside the Mandap: Kanyadaan, Lajahoma, Saptapadi, and Sindoor Daan",
+      "paragraphs": [
+        "Every phase of the Vivah Sanskar carries profound psychological and spiritual symbolism. During Var Puja and Madhuparka, the bride's parents honor the groom as a manifestation of Lord Vishnu, offering honey, curd, and ghee to sweeten his entry into their family. In Kanyadaan, the bride's father and mother place her right hand into the groom's right hand over sacred Kusha grass and holy water, reciting the solemn vow of 'Dharme cha Arthe cha Kame cha naticharitavya'—requiring the groom to affirm he will never stray from righteousness, prosperity, or emotional devotion toward his bride.",
+        "Following Hasta Milap and the Gath Bandhan—where the bride's pallu or chunri is knotted to the groom's stole with betel nut, turmeric, coins, and durva grass—the couple offers Lajahoma (parched paddy) into the fire, praying for the longevity and prosperity of both families. They then circle the Agni in Pradakshina before performing Saptapadi, taking seven measured steps together toward the northeast (Ishanya) direction, cementing their bond in Vedic law and spiritual truth.",
+        "The ceremony culminates in Mangalsutra Dharan, where the sacred gold and black-beaded necklace is tied with three auspicious knots representing mind, speech, and body, followed by Sindoor Daan at the parting of the bride's hair as an emblem of lifelong Saubhagya. Finally, Purna Ahuti seals the Homa, and elders shower Akshat and rose petals during the Ashirvachanam."
+      ]
+    },
+    {
+      "eyebrow": "Muhurat & Astrology",
+      "heading": "Kundali Synchronization, Shubh Lagna Timing, and Dosha Shanti",
+      "paragraphs": [
+        "In Vedic tradition, time itself is sacred—the cosmic alignment at the exact moment of Antarpat dropping or Mangalya Dharanam sets the energetic signature of the marriage. Rather than selecting a wedding date solely around hotel availability, our senior Jyotish-trained Acharyas analyze both the bride's and groom's Janam Kundalis, Ashtakoota Guna Milan, Chandra Bala, and Tara Bala against the regional Panchang to identify the most auspicious Vivah Muhurat.",
+        "We pay close attention to avoiding inauspicious windows such as Rahukaal, Yamaganda, Bhadra, and Shukra or Guru Astha (combustion of Venus or Jupiter), while pinpointing optimal Abhijit, Godhuli, or specific Lagna windows suited to your tradition. If either partner's horoscope shows Manglik Dosha, Nadi Dosha, or Graha afflictions, our Acharyas recommend gentle, authentic pre-ceremony shanti remedies integrated seamlessly into the wedding morning rather than inducing unnecessary fear.",
+        "Once the Muhurat is locked, we reverse-engineer the entire wedding-day schedule—working backward from the exact Lagna minute to determine when the Baraat should arrive, when Ganesh Pujan must commence, and when the bride's entry should begin—so your sacred peak moment happens right on astrological schedule without rushing photography."
+      ]
+    },
+    {
+      "eyebrow": "Transparent Packages",
+      "heading": "Comparing Our Three Wedding Packages: ₹11,000, ₹31,000, and ₹51,000",
+      "paragraphs": [
+        "Families planning a wedding deserve complete financial clarity without opaque dakshina negotiations on the mandap. We structure our Vivah Sanskar offerings into three transparent tiers designed for different ceremony scales. Our ₹11,000 Core Vivah package is ideal for intimate temple, home, or Arya Samaj-style weddings of up to two hours, featuring one senior Acharya who conducts Ganesh Pujan, Kanyadaan, Vivah Homa, Saptapadi, and Mangalsutra Dharan with bilingual explanations and essential havan samagri.",
+        "Our most popular ₹31,000 Wedding & Muhurat package covers a full 3-to-4-hour regional Vivah Sanskar (Maharashtrian, North Indian, Gujarati, or South Indian) led by one senior Acharya and one assistant Acharya. It includes comprehensive Kundali Muhurat consultation, customized Gotra Sankalpa, a pre-ceremony family briefing, the complete digital Ceremony Dossier, and our full premium organic samagri kit including copper Kalash, Panchamrit essentials, and low-smoke hotel-compliant havan setup.",
+        "For grand hotel, palace, or multi-day destination weddings, the ₹51,000 Complete Wedding Suite provides two senior Gurukul Acharyas plus a dedicated ritual coordinator, full Vedic chanting with Shukla Yajur Veda or Rig Veda swara, integrated morning Ganesh & Gauri Pujan, customized bilingual printed guest booklets, and end-to-end coordination with your wedding planner and photography team."
+      ]
+    },
+    {
+      "eyebrow": "Photography & Pacing",
+      "heading": "Harmonizing Sacred Pacing with Candid Photography and Guest Comfort",
+      "paragraphs": [
+        "A common friction point at contemporary weddings occurs when photographers and videographers interrupt rituals or crowd the mandap, breaking the spiritual concentration of the couple and parents. Our Acharyas work as collaborative partners with your media team, establishing clear visual sightlines before the ceremony starts so cameras capture every tear, smile, and sacred gesture without obstructing the havan kund.",
+        "We naturally build brief, graceful 15-second pauses at key photographic milestones—such as the lifting of the Antarpat, the placement of the bride's hand in Kanyadaan, the tying of the Mangalsutra knots, and the Sindoor application—while keeping the underlying Sanskrit chant flowing smoothly. This thoughtful pacing ensures both timeless heirloom photographs and an authentic, unhurried spiritual atmosphere.",
+        "We also advise families on mandap ergonomics: positioning low-back cushions or ergonomic chowkis at comfortable heights for elders, keeping microphones at chest level so chants resonate warmly across the ballroom, and arranging prasad and Akshat distribution bowls at guest aisles so everyone participates effortlessly."
+      ]
+    },
+    {
+      "eyebrow": "Post-Ceremony Guidance",
+      "heading": "Concluding Ashirvad, Griha Pravesh Continuity, and Sacred Keepsakes",
+      "paragraphs": [
+        "As the Purna Ahuti rises from the sacred fire and the Acharya recites the concluding Shanti Patha and Ashirvachanam, the Vivah Sanskar transitions into the couple's new life together. Before departing the mandap, our Acharya guides the newlyweds and both sets of parents on the proper handling of consecrated items—including the sacred Kalash coconut, the Gath Bandhan cloth, and the consecrated turmeric and Akshat—explaining which keepsakes should accompany the bride to her new home.",
+        "For families continuing directly into Vidaai, Griha Pravesh, or Satyanarayan Pooja the following day, our team coordinates the seamless handover of ritual continuity, ensuring the sacred Kalash water and blessings from the Vivah mandap are carried into the home threshold. Every couple also receives digital guidance on simple daily Grihastha prayers to keep the spiritual harmony of their wedding day alive for decades."
+      ]
+    }
+  ],
+  "extendedFaqs": [
+    {
+      "id": "vivah-packages-comparison",
+      "question": "What is the exact difference between the ₹11,000, ₹31,000, and ₹51,000 wedding packages?",
+      "answer": "The ₹11,000 Core Vivah package includes one Acharya for a streamlined 1.5–2 hour ceremony with essential havan samagri, ideal for intimate home or temple weddings. The ₹31,000 Wedding & Muhurat package includes two Acharyas (lead + assistant) for a full 3–4 hour regional ceremony, Kundali Muhurat selection, pre-ceremony family briefing, Ceremony Dossier, and complete organic samagri. The ₹51,000 Complete Wedding Suite adds two senior Acharyas, a dedicated ritual coordinator, morning Ganesh/Gauri Pujan integration, bilingual guest ritual guides, and full hospitality/planner coordination."
+    },
+    {
+      "id": "vivah-intercultural-customs",
+      "question": "Can you blend two regional traditions—for example, Maharashtrian and North Indian or Gujarati and South Indian?",
+      "answer": "Yes. Intercultural weddings are one of our core specialties. During the pre-ceremony family briefing, our senior Acharya meets both families to design a unified ritual sequence—for instance, combining a North Indian Baraat and Jaimala with a Maharashtrian Antarpat and Mangalashtak, or pairing Gujarati Hastamelap with Vedic Saptapadi—so both lineages feel deeply honored."
+    },
+    {
+      "id": "vivah-hotel-smoke-compliance",
+      "question": "Our wedding is inside an air-conditioned 5-star hotel ballroom. Will the Vivah Homa trigger smoke alarms?",
+      "answer": "No. We use a specialized double-walled brass/copper havan kund with kiln-dried, resin-free mango and pipal wood, pure A2 cow ghee, and organic herbal samagri free of synthetic camphor or chemical binders. We also coordinate directly with hotel engineering teams beforehand to ensure heat shields and ventilation comply with strict ballroom safety policies."
+    },
+    {
+      "id": "vivah-bilingual-hindi-devanagari",
+      "question": "क्या विवाह संस्कार के दौरान सभी मंत्रों का अर्थ हिंदी या मराठी में भी समझाया जाता है? (Kya Vivah ke dauran mantron ka arth Hindi ya Marathi mein samjhaya jata hai?)",
+      "answer": "जी हाँ, बिल्कुल। हमारे आचार्य प्रत्येक संस्कृत मंत्र—जैसे कन्यादान, लाजाहोम और सप्तपदी के सात वचन—का उच्चारण करने के बाद सरल हिंदी, मराठी और अंग्रेज़ी में उसका भावार्थ समझाते हैं। इससे परिवार के बुज़ुर्गों से लेकर युवा पीढ़ी और मेहमानों तक सभी लोग हर विधि से भावनात्मक रूप से जुड़ पाते हैं।"
+    },
+    {
+      "id": "vivah-samagri-hinglish-marathi",
+      "question": "लग्न विधीसाठी आम्हाला कोणती पूजा सामग्री आणावी लागेल? (Lagna vidhi sathi samagri aamhala aanavi lagel ka?)",
+      "answer": "₹31,000 आणि ₹51,000 पॅकेजमध्ये हवन सामग्री, शुद्ध गाईचे तूप, तांब्याचा कलश, कुंकू, हळद, अक्षता, मौली आणि पंचामृत साहित्य आम्ही स्वतः आणतो. तुम्हाला फक्त ताजी फुले, हार, फळे, नारळ, विड्याची पाने, मंगळसूत्र आणि वधू-वरांचे वस्त्र आणावे लागतील. संपूर्ण यादी आठवडाभर आधी Ceremony Dossier मध्ये दिली जाते."
+    },
+    {
+      "id": "vivah-booking-timeline",
+      "question": "How far in advance should we book our Vivah Acharya, especially for peak wedding dates?",
+      "answer": "For peak auspicious Muhurat dates between November and February or April and May, we recommend booking 2 to 4 months in advance so we can lock your preferred senior Acharya and finalize your Kundali Muhurat early. However, we also accommodate urgent requests 2 to 3 weeks prior subject to Acharya availability."
+    },
+    {
+      "id": "vivah-destination-travel",
+      "question": "Do your Acharyas travel for destination weddings in Goa, Udaipur, Jaipur, Lonavala, or Rishikesh?",
+      "answer": "Yes. Our senior Vedacharyas travel across India for palace, beach, and hill-station destination weddings. For outstation ceremonies, we carry our vacuum-sealed organic havan samagri and brass vessels in checked-luggage kits, and clearly itemize any travel/accommodation logistics upfront before confirmation."
+    },
+    {
+      "id": "vivah-fasting-rules",
+      "question": "Do the bride, groom, and Kanyadaan parents have to fast until Saptapadi?",
+      "answer": "Traditionally, the couple and parents performing Kanyadaan observe a light sattvic fast (allowing fruits, milk, dry fruits, or coconut water) until Kanyadaan and Hastamelap conclude, especially if health or blood sugar requires nourishment. Our Acharya advises a practical, compassionate fasting approach tailored to elders' comfort."
+    },
+    {
+      "id": "vivah-nri-livestream",
+      "question": "We have elderly relatives or friends abroad who cannot travel—how do you include them?",
+      "answer": "During our pre-ceremony briefing, we help position your videographer or livestream camera cleanly behind the Acharya's shoulder so online guests have an unobstructed view of Antarpat, Kanyadaan, and Saptapadi, while our bilingual English explanations keep remote attendees deeply engaged."
+    },
+    {
+      "id": "vivah-rescheduling-advance",
+      "question": "Is there a heavy advance payment, and what happens if our Muhurat or venue time shifts?",
+      "answer": "You can check availability and hold your date on WhatsApp with zero advance payment. If your hotel banquet slot or Muhurat shifts by a few hours, our Acharya team adjusts seamlessly at no penalty."
+    }
+  ],
+  "indexable": true,
+  "placeholder": false,
+  "reviewedAt": "2026-10-25"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "ganesh-pujan",
+  "name": "Ganesh Pujan",
+  "directAnswer": "Ganesh Pujan is the invocation of Lord Ganesha — the remover of obstacles — at the very beginning of any sacred ceremony. No Vedic wedding ritual begins without first seeking Ganesha's blessing. It is a short but essential ceremony, setting the auspicious foundation for everything that follows. TODO: replace with real copy.",
+  "meaning": "Lord Ganesha is the deity of beginnings and the remover of obstacles. By invoking him first, the family ensures that the ceremony proceeds smoothly and that all obstacles — seen and unseen — are cleared from the path of the couple. TODO: replace with real copy.",
+  "whenPerformed": "Always the first ritual of any ceremony — whether engagement, pre-wedding poojas, the main wedding, or post-wedding ceremonies. TODO: replace.",
+  "procedure": [
+    "A small murti or image of Lord Ganesha is placed in the puja area.",
+    "The Acharya recites the Ganesh Dhyan (meditation) and Ganesh Vandana.",
+    "Panchopachara (five-step worship): Gandha, Pushpa, Dhupa, Deepa, Naivedya.",
+    "Modak (sweet) is offered as naivedya.",
+    "Aarti concludes the pujan."
+  ],
+  "preparation": ["Ganesha murti or framed image", "Modak or laddoo for offering", "Fresh flowers", "Agarbatti, camphor, ghee diya"],
+  "samagri": ["Ganesha murti or image", "Modak / Laddoo", "Flowers", "Akshat", "Kumkum", "Sandalwood paste", "Incense (Agarbatti)", "Ghee diya", "Camphor"],
+  "regionalVariations": [
+    { "region": "Maharashtra", "description": "Ganesh Pujan holds special significance — Lord Ganesha is the presiding deity of Maharashtra. The ritual is often more elaborate. TODO: verify." },
+    { "region": "All Traditions", "description": "The mantras recited may vary slightly by tradition and family Kula. TODO: verify and document variations." }
+  ],
+  "relatedServiceSlugs": ["wedding-ceremony", "engagement-ceremony", "pre-wedding-poojas", "post-wedding-ceremonies"],
+  "seo": {
+    "title": "Ganesh Pujan in Weddings — Ritual, Meaning & What to Prepare | Vedic Pooja",
+    "description": "Learn about Ganesh Pujan — why it opens every Vedic wedding ceremony, how it is performed, and what samagri is needed. TODO: replace with real description."
+  },
+  "indexable": true,
+  "placeholder": true
+}

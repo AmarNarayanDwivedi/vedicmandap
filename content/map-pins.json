@@ -1,0 +1,284 @@
+{
+  "pins": [
+    {
+      "slug": "pune",
+      "name": "Pune HQ",
+      "x": 48,
+      "y": 50,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "wakad",
+      "name": "Wakad",
+      "x": 41,
+      "y": 45,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "hinjewadi",
+      "name": "Hinjewadi",
+      "x": 39,
+      "y": 43,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "baner",
+      "name": "Baner",
+      "x": 43,
+      "y": 47,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "kothrud",
+      "name": "Kothrud",
+      "x": 46,
+      "y": 52,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "viman-nagar",
+      "name": "Viman Nagar",
+      "x": 55,
+      "y": 44,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "kharadi",
+      "name": "Kharadi",
+      "x": 58,
+      "y": 47,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "magarpatta",
+      "name": "Magarpatta",
+      "x": 54,
+      "y": 52,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "hadapsar",
+      "name": "Hadapsar",
+      "x": 56,
+      "y": 54,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "pimple-saudagar",
+      "name": "Pimple Saudagar",
+      "x": 43,
+      "y": 43,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "aundh",
+      "name": "Aundh",
+      "x": 44.5,
+      "y": 48,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "pashan",
+      "name": "Pashan",
+      "x": 43.5,
+      "y": 50,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "pcmc",
+      "name": "PCMC",
+      "x": 42,
+      "y": 39,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "pimpri",
+      "name": "Pimpri",
+      "x": 43,
+      "y": 40,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "chinchwad",
+      "name": "Chinchwad",
+      "x": 41.5,
+      "y": 38,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "ravet",
+      "name": "Ravet",
+      "x": 39.5,
+      "y": 40.5,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "shivaji-nagar",
+      "name": "Shivaji Nagar",
+      "x": 48,
+      "y": 48.5,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "deccan",
+      "name": "Deccan Gymkhana",
+      "x": 47.5,
+      "y": 50.5,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "koregaon-park",
+      "name": "Koregaon Park",
+      "x": 52,
+      "y": 48,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "kalyani-nagar",
+      "name": "Kalyani Nagar",
+      "x": 53,
+      "y": 46,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "camp",
+      "name": "Pune Camp",
+      "x": 50,
+      "y": 49,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "bavdhan",
+      "name": "Bavdhan",
+      "x": 42,
+      "y": 51,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "warje",
+      "name": "Warje",
+      "x": 44,
+      "y": 55,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "katraj",
+      "name": "Katraj",
+      "x": 49,
+      "y": 57,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "sinhagad-road",
+      "name": "Sinhagad Road",
+      "x": 46,
+      "y": 58,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "kondhwa",
+      "name": "Kondhwa",
+      "x": 52,
+      "y": 56,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "lonavala",
+      "name": "Lonavala",
+      "x": 38,
+      "y": 46,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "mulshi",
+      "name": "Mulshi",
+      "x": 36,
+      "y": 52,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "mahabaleshwar",
+      "name": "Mahabaleshwar",
+      "x": 42,
+      "y": 65,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "alibaug",
+      "name": "Alibaug",
+      "x": 32,
+      "y": 50,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "mumbai",
+      "name": "Mumbai",
+      "x": 34,
+      "y": 44,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "nashik",
+      "name": "Nashik",
+      "x": 44,
+      "y": 35,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "satara-wai",
+      "name": "Satara & Wai",
+      "x": 46,
+      "y": 68,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "kolhapur",
+      "name": "Kolhapur",
+      "x": 45,
+      "y": 80,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    },
+    {
+      "slug": "shirdi",
+      "name": "Shirdi",
+      "x": 52,
+      "y": 35,
+      "hasPage": true,
+      "poster": "vedic-wedding-pooja.avif"
+    }
+  ]
+}

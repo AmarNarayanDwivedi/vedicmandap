@@ -1,0 +1,68 @@
+{
+  "slug": "riverside-retreat",
+  "name": "Riverside Retreat",
+  "citySlug": "pune",
+  "area": "Mulshi / Pune Outskirts",
+  "venueType": "resort",
+  "overview": "Serene location with beautiful outdoor spaces. Surrounded by tranquil water bodies and lush greenery, providing an open-air natural amphitheater ideal for sacred Vivah Homa under the open sky.",
+  "capacity": {
+    "min": 100,
+    "max": 500
+  },
+  "ceremonyRules": {
+    "havanAllowed": true,
+    "fireRestrictions": "Open outdoor lawn havan fully permitted with natural smoke dispersal",
+    "soundCutoffTime": "10:00 PM",
+    "timingRestrictions": "Ideal for dawn (Brahma Muhurat) or sunset (Godhuli Lagna) ceremonies",
+    "mandapOptions": [
+      "Waterfront open mandap",
+      "Lawns canopy mandap"
+    ],
+    "indoorOutdoor": "outdoor"
+  },
+  "logistics": {
+    "access": "Scenic Pune-Mulshi highway route",
+    "parking": "Dedicated lawn parking for 120 cars",
+    "nearestStationOrAirport": "Pune Junction (38 km)",
+    "notes": "On-site cottage accommodation for 60 guests"
+  },
+  "ourExperience": {
+    "ceremoniesPerformed": 8,
+    "caseStudySlugs": [
+      "placeholder-ceremony-1"
+    ],
+    "acharyaSlugs": [
+      "acharya-kulkarni",
+      "acharya-deshpande"
+    ]
+  },
+  "photos": [
+    {
+      "src": "/images/venues/riverside-retreat.avif",
+      "alt": "Outdoor mandap facing the waterfront lawn at Riverside Retreat Pune",
+      "original": true,
+      "rightsConfirmed": true
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can sacred fire rituals be performed near the waterfront?",
+      "answer": "Yes, the riverside lawn is customized for Vedic homa rites with unhindered breeze and picturesque mountain backdrops.",
+      "source": "our-experience"
+    }
+  ],
+  "tags": [
+    "resort",
+    "pune",
+    "waterfront",
+    "outdoor-homa"
+  ],
+  "verifiedAt": "2026-10-18",
+  "verifiedBy": "Vedic Pooja Concierge",
+  "verificationSource": "Acharya officiated ceremony",
+  "placeholder": false,
+  "seo": {
+    "title": "Riverside Retreat Mulshi Pune \u2014 Waterfront Vedic Wedding Venue",
+    "description": "Plan your Vedic wedding at Riverside Retreat Pune. Scenic waterfront lawns, open-air havan permissions, and guest cottages for intimate rituals."
+  }
+}

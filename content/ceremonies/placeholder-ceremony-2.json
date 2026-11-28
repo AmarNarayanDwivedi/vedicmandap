@@ -1,0 +1,19 @@
+{
+  "slug": "placeholder-ceremony-2",
+  "title": "A Marwari Wedding in Mumbai — Placeholder",
+  "ceremonyType": "Wedding",
+  "tradition": "Marwari",
+  "city": "Mumbai",
+  "guestProfile": "TODO: replace. Approximately 400 guests.",
+  "requirements": "TODO: replace. Full Marwari ceremony with Jaimala, Kanyadaan, Saptapadi, and evening reception.",
+  "challenge": "TODO: replace. Coordinating multiple Acharyas across a two-day ceremony in a high-rise banquet venue.",
+  "solution": "TODO: replace. Pre-ceremony venue survey, portable Havan Kund setup, and detailed ceremony dossier shared with the family.",
+  "acharyaSlugs": ["acharya-deshpande", "acharya-joshi"],
+  "gallery": [
+    { "src": "/images/placeholder-ceremony.webp", "alt": "Ceremony — Placeholder" }
+  ],
+  "outcome": "TODO: replace. A beautiful two-day ceremony completed seamlessly.",
+  "date": "2024-02-10",
+  "indexable": true,
+  "placeholder": true
+}

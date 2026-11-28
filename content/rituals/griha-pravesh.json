@@ -1,0 +1,27 @@
+{
+  "slug": "griha-pravesh",
+  "name": "Griha Pravesh",
+  "directAnswer": "Griha Pravesh is the sacred ritual marking a bride's first entry into her new home after the wedding. The house is purified, a Kalash is worshipped, and the bride enters by overturning a vessel of rice at the threshold — symbolising prosperity and abundance she brings to her new family. TODO: replace with real copy.",
+  "meaning": "The new home becomes a sacred space through Griha Pravesh. The ritual purifies the house, welcomes the goddess Lakshmi in the form of the new bride, and sets the tone for a prosperous household. TODO: replace with real copy.",
+  "whenPerformed": "Performed on the day of the bride's first official entry into the new marital home — usually a day or a few days after the wedding, on an auspicious muhurat. TODO: replace.",
+  "procedure": [
+    "The home is cleaned and decorated.",
+    "A Kalash (water vessel) with coconut and mango leaves is placed at the entrance.",
+    "The Acharya performs Vastu Pujan and home purification with mantras.",
+    "The bride kicks over a vessel filled with rice at the threshold with her right foot.",
+    "The couple enters together and performs Ghar Laxmi Pujan."
+  ],
+  "preparation": ["Kalash with coconut and mango leaves", "Raw rice in a vessel for the threshold ritual", "Rangoli at the entrance", "Flowers and diyas"],
+  "samagri": ["Kalash", "Coconut", "Mango leaves", "Rice", "Kumkum", "Flowers", "Diyas", "Camphor"],
+  "regionalVariations": [
+    { "region": "North India", "description": "The ritual includes Kalash Sthapana and the rice-kicking ceremony at the threshold. TODO: verify with real research." },
+    { "region": "Maharashtra", "description": "The groom enters first and the bride follows, with specific mantras recited. TODO: verify and expand." }
+  ],
+  "relatedServiceSlugs": ["post-wedding-ceremonies", "wedding-ceremony"],
+  "seo": {
+    "title": "Griha Pravesh — Ritual, Meaning & Muhurat | Vedic Pooja",
+    "description": "Learn about Griha Pravesh — the sacred ritual of a bride's first entry into her new home. Meaning, procedure, and what to prepare. TODO: replace."
+  },
+  "indexable": true,
+  "placeholder": true
+}

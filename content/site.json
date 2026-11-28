@@ -1,0 +1,65 @@
+{
+  "brandName": "Vedic Mandap",
+  "domain": "https://vedicpooja.com",
+  "whatsappNumber": "919000000000",
+  "phone": "+91 90000 00000",
+  "email": "namaste@vedicpooja.com",
+  "analyticsId": "",
+  "baseCity": "Pune, Maharashtra",
+  "claimsVerification": {
+    "travelSupportVerified": false,
+    "orientationCallVerified": false,
+    "zeroHiddenDakshinaVerified": false,
+    "pureGheeVerified": false
+  },
+  "nav": [
+    { "label": "Weddings", "href": "/weddings" },
+    { "label": "Traditions", "href": "/traditions" },
+    { "label": "Locations", "href": "/location" },
+    { "label": "Packages", "href": "/packages" },
+    { "label": "Guides", "href": "/guides" },
+    { "label": "Acharyas", "href": "/acharyas" }
+  ],
+  "footer": {
+    "columns": [
+      {
+        "heading": "Weddings",
+        "links": [
+          { "label": "Vedic Wedding Ceremony", "href": "/weddings/wedding-ceremony" },
+          { "label": "Engagement Ceremony", "href": "/weddings/engagement-ceremony" },
+          { "label": "Pre-Wedding Poojas", "href": "/weddings/pre-wedding-poojas" },
+          { "label": "Muhurat & Kundali Matching", "href": "/weddings/muhurat-and-kundali-matching" },
+          { "label": "Post-Wedding Rites", "href": "/weddings/post-wedding-ceremonies" }
+        ]
+      },
+      {
+        "heading": "Explore",
+        "links": [
+          { "label": "Our Vedic Acharyas", "href": "/acharyas" },
+          { "label": "Regional Traditions", "href": "/traditions" },
+          { "label": "Curated Packages", "href": "/packages" },
+          { "label": "NRI Family Guidance", "href": "/nri" },
+          { "label": "Frequently Asked Questions", "href": "/faq" }
+        ]
+      },
+      {
+        "heading": "Cities",
+        "links": [
+          { "label": "Pune", "href": "/destinations/pune" },
+          { "label": "Mumbai", "href": "/destinations/mumbai" },
+          { "label": "Goa", "href": "/destinations/goa" },
+          { "label": "Udaipur", "href": "/destinations/udaipur" },
+          { "label": "Jaipur", "href": "/destinations/jaipur" },
+          { "label": "Varanasi", "href": "/destinations/varanasi" },
+          { "label": "Bengaluru", "href": "/destinations/bengaluru" },
+          { "label": "Delhi NCR", "href": "/destinations/delhi" }
+        ]
+      }
+    ]
+  },
+  "social": [],
+  "defaultSeo": {
+    "title": "Vedic Mandap — Premium Vedic Wedding Ceremonies Across India",
+    "description": "Authentic Vedic wedding ceremonies performed by experienced Acharyas across India. Engagement, pre-wedding poojas, wedding ceremony, and post-wedding rituals. Serving Pune, Mumbai, Goa, and all of India."
+  }
+}

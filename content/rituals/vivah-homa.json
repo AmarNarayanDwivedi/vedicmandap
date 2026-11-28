@@ -1,0 +1,27 @@
+{
+  "slug": "vivah-homa",
+  "name": "Vivah Homa",
+  "directAnswer": "The Vivah Homa is the sacred fire ceremony at the heart of a Vedic wedding. Offerings of ghee, samagri, and sacred herbs are made into the fire while the Acharya recites specific Vedic mantras — the fire witnesses the union, purifies the couple, and carries their vows to the divine. TODO: replace with real copy.",
+  "meaning": "In Vedic tradition, Agni (fire) is the eternal witness and messenger between humans and the divine. The Vivah Homa invokes Agni as the highest witness to the marriage, making the union sacred and unbreakable. TODO: replace with real copy.",
+  "whenPerformed": "The Vivah Homa is performed during the main wedding ceremony, after Kanyadaan and before the Saptapadi. It is the central act around which all other rituals are organised. TODO: replace.",
+  "procedure": [
+    "The Havan Kund (fire pit) is prepared and consecrated by the Acharya.",
+    "The sacred fire (Agni) is lit using ghee and a fire-starting mantra.",
+    "The couple sits facing the fire; the Acharya leads the mantras.",
+    "Offerings of ghee, samagri, and sesame are made at specific intervals.",
+    "The couple offers Ahuti (oblations) together, sealing their union in the presence of Agni."
+  ],
+  "preparation": ["Havan Kund (must be permitted by venue)", "Dry wood / mango wood", "Ghee (Desi cow preferred)", "Havan Samagri"],
+  "samagri": ["Havan Kund", "Mango wood", "Ghee", "Havan Samagri", "Camphor", "Sesame seeds", "Barley"],
+  "regionalVariations": [
+    { "region": "Maharashtra", "description": "The Homa is often shorter, with the Saptapadi intertwined. TODO: verify with real research." },
+    { "region": "North India", "description": "The Homa can be more elaborate, with longer mantra sequences. TODO: verify and expand." }
+  ],
+  "relatedServiceSlugs": ["wedding-ceremony", "pre-wedding-poojas"],
+  "seo": {
+    "title": "Vivah Homa — The Sacred Fire Ceremony of a Vedic Wedding | Vedic Pooja",
+    "description": "Learn about the Vivah Homa — its meaning, procedure, samagri, and role in a Vedic wedding. TODO: replace with real description."
+  },
+  "indexable": true,
+  "placeholder": true
+}

@@ -1,0 +1,65 @@
+{
+  "categories": ["General", "Ceremonies", "Booking", "NRI Families", "Venues", "Pune"],
+  "faqs": [
+    {
+      "id": "best-venues-vedic-wedding-pune",
+      "question": "What are the best venues for a Vedic wedding in Pune?",
+      "answer": "The ideal venue depends on whether your family prefers an authentic heritage setting, an open-air scenic resort, or an air-conditioned banquet hall. For heritage courtyard ambiance, venues like Heritage Wada in old Pune offer traditional Maratha architecture and acoustics. For outdoor waterfront and scenic havan rituals, Riverside Retreat in Mulshi and lakeside properties near Khadakwasla provide serene open skies. For luxury banquets with indoor havan compliance, The Grand Regency in Koregaon Park and select 5-star properties in Kalyani Nagar provide specialized exhaust protocols and spacious mandap zones.",
+      "category": "Pune"
+    },
+    {
+      "id": "provide-acharyas-in-pune",
+      "question": "Do you provide Acharyas in Pune?",
+      "answer": "Yes. Our council includes initiated, Gurukul-trained Acharyas permanently based in Pune who specialize in Rig Vedic, Yajur Vedic, Madhva, and Smarta traditions. Each Acharya recites authentic Sanskrit mantras with clear bilingual explanations in Marathi, Hindi, and English so that elders, the couple, and guests understand every sacred rite.",
+      "category": "Pune"
+    },
+    {
+      "id": "help-muhurat-kundali-matching",
+      "question": "Can you help with muhurat and kundali matching?",
+      "answer": "Yes. Our senior Jyotishya Acharyas calculate auspicious Vivah Muhurats by analyzing the couple's birth charts (Janma Kundali), gotras, and regional Panchang. We pinpoint the exact Shastric lagna window for the Saptapadi and Hasta Milap, ensuring both bride and groom families have complete alignment well ahead of venue booking.",
+      "category": "Ceremonies"
+    },
+    {
+      "id": "how-early-should-we-book",
+      "question": "How early should we book?",
+      "answer": "For auspicious wedding dates during the peak Vivah season (November to February and May to June), we recommend reserving your Acharya team 3 to 6 months in advance. For dates outside peak season or intimate home ceremonies, 3 to 4 weeks notice is generally sufficient to coordinate samagri and pre-ceremony consultations.",
+      "category": "Booking"
+    },
+    {
+      "id": "assist-venue-decoration-arrangements",
+      "question": "Do you assist with venue decoration and other arrangements?",
+      "answer": "Our primary responsibility is the spiritual and ritual sanctity of your wedding — providing experienced Acharyas, pure turnkey puja samagri, havan kund setup, and step-by-step ceremony direction. We provide clear technical specifications for your decorator (mandap orientation towards East/North-East, open airflow for havan smoke, fire-safe flooring), and we collaborate directly with your venue event team to ensure a flawless ceremony setup.",
+      "category": "General"
+    },
+    {
+      "id": "what-is-included-in-the-package",
+      "question": "What is included in the package?",
+      "answer": "Our Vedic wedding packages include: initiated Acharyas as per your tradition, complete pure organic samagri (cow's ghee, havan herbs, sacred red thread, kalash, dhoop, kumkum, akshat), pre-wedding muhurat verification, custom gotra mantra preparations, bilingual ritual commentary throughout the rites, and post-ceremony blessings. The family only provides personal items such as the Mangalsutra, bridal garments, and fresh flowers/fruits.",
+      "category": "Ceremonies"
+    },
+    {
+      "id": "can-we-customize-the-rituals",
+      "question": "Can we customize the rituals?",
+      "answer": "Yes. Vedic Vivah Sanskar is inherently adaptable to your family's regional sampradaya (customs). Whether you want to incorporate Maharashtrian Antarpat & Mangalashtak, Gujarati Kanya Aagman & Chero Pakaryo, North Indian Jaimala, or South Indian Kanyadaan & Oonjal, our Acharyas seamlessly harmonize scriptural Vedic rites with your regional heritage.",
+      "category": "Ceremonies"
+    },
+    {
+      "id": "do-you-provide-acharyas-at-my-location",
+      "question": "Do you provide Acharyas at my location?",
+      "answer": "Yes. While rooted in Pune and Mumbai, our Acharyas travel across all Indian cities and destination hubs, including Goa, Udaipur, Jaipur, Bengaluru, Delhi NCR, Varanasi, and international locations. We manage all ritual materials and travel coordination seamlessly.",
+      "category": "General"
+    },
+    {
+      "id": "what-is-a-vedic-wedding",
+      "question": "What is a Vedic wedding?",
+      "answer": "A Vedic wedding (Vivah Sanskar) is a sacred spiritual covenant rooted in the ancient Vedas. Performed in front of Agni (the divine fire witness) and guided by authentic Sanskrit mantras, it unites two souls and their families across seven lifetimes through profound rites such as Kanyadaan, Vivah Homa, and Saptapadi.",
+      "category": "General"
+    },
+    {
+      "id": "how-long-does-ceremony-take",
+      "question": "How long does a Vedic wedding ceremony take?",
+      "answer": "A complete, traditional Vedic Vivah Sanskar typically takes 3 to 4 hours from Ganesh Pujan to final Ashirvad. If your venue schedule or family prefers an expedited yet fully scriptural sequence, our Acharyas can conduct a concise 2-hour ceremony preserving all essential Shastric rites without cutting corners.",
+      "category": "Ceremonies"
+    }
+  ]
+}

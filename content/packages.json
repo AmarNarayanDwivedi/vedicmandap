@@ -1,0 +1,136 @@
+{
+  "disclaimer": "Starting from prices listed are indicative. Travel and pooja samagri arrangements may vary depending on the location. Please confirm the final details with our team.",
+  "packages": [
+    {
+      "id": "wedding-essentials",
+      "name": "Wedding Essentials",
+      "bestFor": "Focused Vedic wedding pooja with authentic ritual samagri and initiated Acharya",
+      "startingPrice": {
+        "amount": 11000,
+        "currency": "INR",
+        "note": "Starting from — travel and arrangements vary by location"
+      },
+      "priceVerified": true,
+      "numberOfAcharyas": "1 Initiated Gurukul Acharya",
+      "samagriScope": "Pure copper havan kund, certified Desi cow ghee, sacred samidha wood & 40+ organic herbs included",
+      "muhuratScope": "Pre-ceremony Vivah Lagna auspicious timing alignment",
+      "duration": "2.5 to 3.5 hours",
+      "languages": ["Sanskrit", "Marathi", "Hindi", "English"],
+      "dossierIncluded": false,
+      "included": [
+        "Wedding pooja",
+        "Pooja samagri",
+        "1 Initiated Gurukul Acharya",
+        "Pure copper havan kund with fire-mat safety",
+        "Bilingual ceremony explanation for guests"
+      ],
+      "ritualHighlights": [
+        "Ganesh Pujan & Sankalp",
+        "Antarpat & Mangalashtak",
+        "Kanyadaan & Hastamelap",
+        "Vivah Homa & Laja Homa",
+        "Saptapadi (7 Sacred Vows)",
+        "Mangalsutra Dharan & Sindoor Daan",
+        "Aashirwad (Blessings)"
+      ],
+      "optionalAddOns": [
+        "Ganesh Sthapana (Price to be confirmed with our team)",
+        "Mandap Pooja (Price to be confirmed with our team)",
+        "Second Acharya for chanting support (To be confirmed with our team)",
+        "Additional ceremony coordination (To be confirmed with our team)"
+      ],
+      "notes": "Covers the core Vedic wedding pooja along with essential pooja samagri. Travel arrangements depend on location."
+    },
+    {
+      "id": "wedding-and-muhurat",
+      "name": "Wedding & Muhurat",
+      "bestFor": "Couples needing both engagement & wedding ceremonies with Shastric muhurat guidance",
+      "startingPrice": {
+        "amount": 31000,
+        "currency": "INR",
+        "note": "Starting from — travel and arrangements vary by location"
+      },
+      "priceVerified": true,
+      "numberOfAcharyas": "1–2 Experienced Vedic Acharyas",
+      "samagriScope": "Complete havan and pooja samagri for both Engagement and Wedding ceremonies",
+      "muhuratScope": "2 Certified Shastric Muhurats (Engagement Muhurat + Vivah Lagna Calculation)",
+      "duration": "Dual Milestone (Engagement: ~2 hrs + Wedding: 3.5–4 hrs)",
+      "languages": ["Sanskrit", "Marathi", "Hindi", "English"],
+      "dossierIncluded": true,
+      "included": [
+        "Engagement pooja",
+        "Engagement muhurat",
+        "Wedding pooja",
+        "Wedding muhurat",
+        "1–2 Experienced Vedic Acharyas",
+        "Turnkey havan samagri for both ceremonies",
+        "Written Ceremony Dossier & vow guide for families"
+      ],
+      "ritualHighlights": [
+        "Engagement Shastric Roka / Sagai Sankalp",
+        "Pre-wedding family orientation call",
+        "Ganesh Pujan & Kalash Sthapana",
+        "Antarpat & Traditional Mangalashtak",
+        "Kanyadaan & Vivah Homa",
+        "Saptapadi with live bilingual vow translation",
+        "Sindoor Daan & Mangalsutra Dharan",
+        "Purna Ahuti & Elders' Aashirwad"
+      ],
+      "optionalAddOns": [
+        "Kundali Milan consultation (To be confirmed with our team)",
+        "Additional family poojas (To be confirmed with our team)",
+        "Post-wedding rituals (To be confirmed with our team)",
+        "Additional Pooja Samagri (To be confirmed with our team)"
+      ],
+      "notes": "Comprehensive coverage of both engagement and wedding poojas with certified Shastric muhurat consultations."
+    },
+    {
+      "id": "complete-wedding-rituals",
+      "name": "Complete Wedding Rituals",
+      "bestFor": "Full traditional wedding journey including Kundali Milan, Haldi, and separate Grah Pravesh",
+      "startingPrice": {
+        "amount": 51000,
+        "currency": "INR",
+        "note": "Starting from — travel and arrangements vary by location"
+      },
+      "priceVerified": true,
+      "numberOfAcharyas": "2 Senior Gurukul Acharyas",
+      "samagriScope": "All-inclusive turnkey sacred samagri kits across Haldi, Engagement, Vivah, and Grah Pravesh",
+      "muhuratScope": "Complete Astrological Suite: Kundali Milan + Engagement, Vivah Lagna & Grah Pravesh Muhurats",
+      "duration": "Multi-day ceremony journey (Haldi + Engagement + Vivah + Grah Pravesh)",
+      "languages": ["Sanskrit", "Marathi", "Hindi", "English"],
+      "dossierIncluded": true,
+      "included": [
+        "Engagement pooja",
+        "Engagement muhurat",
+        "Wedding pooja",
+        "Wedding muhurat",
+        "Kundali Milan",
+        "Haldi pooja",
+        "One separate Grah Pravesh ceremony",
+        "2 Senior Gurukul Acharyas (Lead Priest + Chanting Acharya)",
+        "Turnkey samagri for all 4 ceremonial milestones",
+        "Ceremony Dossier with comprehensive ritual translations"
+      ],
+      "ritualHighlights": [
+        "Detailed Kundali Milan Ashta Kuta compatibility analysis",
+        "Engagement Pooja & Ring sanctification",
+        "Haldi purificatory pooja & Mangala snanam mantras",
+        "Ganesh Sthapana, Punyahavachanam & Kalash Pujan",
+        "Antarpat & Traditional Mangalashtak",
+        "Sacred Vivah Homa with pure cow ghee oblations",
+        "Ashmarohana & Saptapadi (7 circumambulations)",
+        "Mangalsutra, Sindoor & Surya-Dhruva Darshan",
+        "One separate dedicated Grah Pravesh ceremony (flexible date)",
+        "Vedic Aashirwad & Phala Pratigraha"
+      ],
+      "optionalAddOns": [
+        "Additional Muhurat Consultation (To be confirmed with our team)",
+        "Additional Pooja Samagri (To be confirmed with our team)",
+        "Additional family poojas (To be confirmed with our team)",
+        "On-ground ritual coordinator (To be confirmed with our team)"
+      ],
+      "notes": "Our most complete traditional offering. Includes exactly one separate Grah Pravesh ceremony (scheduled flexibly before or after the wedding day as per muhurat)."
+    }
+  ]
+}
